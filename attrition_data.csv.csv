@@ -1,0 +1,1001 @@
+employee_id,age,gender,department,job_role,job_level,monthly_income,years_at_company,overtime,business_travel,marital_status,education,num_companies_worked,distance_from_home,environment_satisfaction,job_satisfaction,work_life_balance,years_since_promotion,training_hours_last_year,attrition
+2824-AXIH,35,Male,Research & Development,Research Director,4,131345,9,No,Travel_Frequently,Single,Bachelor,2,30,3,1,2,3,21,No
+2674-CMDL,31,Female,Operations,Operations Analyst,2,52145,6,No,Travel_Rarely,Divorced,Bachelor,2,18,2,1,2,4,24,Yes
+5554-OULF,30,Female,Research & Development,Laboratory Technician,2,53821,2,Yes,Travel_Rarely,Married,PhD,3,20,3,1,4,2,26,Yes
+6155-GUPM,31,Male,Operations,Operations Analyst,2,52861,7,No,Travel_Rarely,Married,PhD,2,14,1,3,3,1,24,No
+2040-MMTO,35,Female,Sales,Manager,3,86438,7,No,Travel_Rarely,Married,High School,1,1,3,3,,0,6,No
+4258-ELYF,35,Female,Sales,Manager,5,190817,15,No,Travel_Frequently,Married,Bachelor,3,25,4,4,3,1,31,No
+8787-RFIQ,32,Male,Operations,Operations Analyst,2,48778,4,No,Travel_Rarely,Divorced,Bachelor,3,13,3,3,1,0,21,Yes
+1514-KCQH,28,Male,Research & Development,Research Scientist,2,50405,6,No,Travel_Rarely,Single,Bachelor,2,14,3,3,1,1,19,No
+2790-HGGR,37,Male,Sales,Sales Executive,3,93258,10,Yes,Travel_Frequently,Single,High School,3,5,2,3,4,3,28,Yes
+7396-IZZO,39,Female,Research & Development,Research Director,5,215907,13,No,Travel_Rarely,Single,Bachelor,2,25,1,2,3,4,48,No
+4853-MDSH,28,Male,Sales,Sales Representative,1,30860,8,No,Travel_Rarely,Married,Master,1,26,1,2,4,1,27,No
+5345-ELCH,23,Male,Research & Development,Laboratory Technician,2,57976,0,No,Travel_Frequently,Divorced,High School,2,21,2,3,3,0,31,Yes
+5325-QPIB,43,Female,Research & Development,Research Scientist,3,63979,9,No,Travel_Frequently,Single,High School,2,7,1,2,3,6,19,No
+1653-LGVH,35,Male,Sales,Sales Executive,4,154951,12,No,Non-Travel,Single,Master,2,11,4,4,4,1,11,No
+5371-FZWD,37,Female,Research & Development,Laboratory Technician,2,59798,13,Yes,Travel_Rarely,Married,Bachelor,4,10,3,2,4,2,0,Yes
+5279-FSIB,26,Female,Research & Development,Research Scientist,3,67634,0,Yes,Travel_Rarely,Single,Master,6,26,2,2,4,0,15,No
+6143-VDXJ,35,Female,Sales,Sales Executive,3,92793,10,No,Non-Travel,Single,Bachelor,4,12,2,3,3,3,9,No
+8752-ZZXF,44,Female,Sales,Sales Representative,2,60054,14,Yes,Travel_Rarely,Divorced,Bachelor,4,1,3,3,2,2,29,No
+3417-UWAY,41,Male,Operations,Manager,4,128133,16,No,Travel_Rarely,Married,Bachelor,1,9,3,2,3,0,32,No
+8305-FXPO,28,Male,Research & Development,Laboratory Technician,2,41705,7,No,Travel_Rarely,Married,Bachelor,1,14,3,1,2,1,40,No
+7812-BGNM,30,Female,Human Resources,HR Executive,2,47739,2,No,Non-Travel,Divorced,Bachelor,0,9,2,2,2,1,33,No
+7624-XFOE,27,Male,Human Resources,HR Executive,3,93676,4,Yes,Travel_Rarely,Married,Bachelor,4,17,4,2,4,4,15,No
+9837-BLHU,25,Female,Research & Development,Manager,3, ,0,Yes,Travel_Frequently,Single,Bachelor,3,7,3,3,1,0,35,Yes
+1420-JSVM,24,Male,Research & Development,Research Director,4,109714,4,No,Travel_Frequently,Single,Bachelor,6,1,1,3,1,2,18,No
+9031-DNLU,33,Male,Operations,Operations Analyst,2,57780,9,No,Travel_Rarely,Married,Master,5,1,1,4,2,2,6,No
+1470-PKFP,39,Male,Research & Development,Manager,4,130205,9,Yes,Travel_Rarely,Married,Bachelor,1,1,2,1,2,4,25,Yes
+4986-JVSL,35,Female,Sales,Sales Executive,3,72119,8,Yes,Travel_Frequently,Married,Master,2,7,3,2,3,4,23,No
+4180-JHLF,38,Male,Research & Development,Research Director,4,97092,8,No,Travel_Rarely,Divorced,Bachelor,1,7,1,4,3,0,25,No
+7565-PCSU,33,Male,Sales,Sales Representative,2,53115,8,No,Travel_Frequently,Married,Master,1,7,3,1,4,1,39,No
+5335-VCFH,31,Male,Research & Development,Laboratory Technician,1,32033,1,No,Non-Travel,Married,Bachelor,3,15,4,2,1,0,7,Yes
+3441-IECB,31,Female,Research & Development,Research Scientist,3,68073,10,No,Travel_Rarely,Single,Master,2,11,2,3,4,4,20,No
+5415-SBYY,34,Female,Research & Development,Research Scientist,3,79242,10,Yes,Travel_Rarely,Married,Master,1,5,2,4,3,0,38,No
+8451-CKIK,38,Male,Research & Development,Manager,5,147589,11,No,Travel_Frequently,Single,Bachelor,2,17,2,4,3,1,39,No
+3594-JRAR,30,Male,Research & Development,Laboratory Technician,1,38032,4,No,Travel_Rarely,Divorced,PhD,0,4,4,3,4,3,18,No
+5526-YZNK,32,Female,Human Resources,HR Executive,2,52803,10,Yes,Travel_Rarely,Married,Bachelor,1,14,2,3,3,0,24,Yes
+8749-WZMM,45,Male,Human Resources,Manager,5,222625,15,No,Non-Travel,Married,Bachelor,3,10,3,1,3,4,10,No
+6546-TWMU,39,Male,Research & Development,Research Scientist,3,78018,7,No,Travel_Rarely,Single,Bachelor,8,25,3,3,1,1,27,Yes
+6314-ZBJL,26,Male,Research & Development,Laboratory Technician,2,59158,1,No,Travel_Rarely,Divorced,High School,3,12,1,4,4,1,31,No
+3588-COLS,44,Male,Research & Development,Manager,5,215955,18,Yes,Travel_Rarely,Single,PhD,6,10,2,3,3,4,22,No
+9138-JYZH,37,Female,Sales,Sales Executive,4,142502,11,Yes,Travel_Rarely,Single,High School,0,20,1,4,2,2,24,No
+4289-EZRL,38,Female,Sales,Manager,3,85623,15,No,Travel_Rarely,Divorced,High School,5,1,4,4,3,2,8,Yes
+9791-DOLV,37,Male,Operations,Coordinator,2,40551,10,No,Travel_Rarely,Divorced,Bachelor,4,21,2,2,1,3,0,No
+5986-PDDH,34,Female,Operations,Coordinator,2,52921,13,No,Non-Travel,Single,Master,4,9,3,2,2,0,23,No
+7018-RULB,38,Female,Research & Development,Laboratory Technician,1,36953,12,No,Travel_Rarely,Married,PhD,3,17,3,3,3,3,44,No
+3417-ZTAI,31,Male,Operations,Coordinator,1,29845,4,No,Travel_Frequently,Single,High School,4,19,1,1,2,4,12,Yes
+4629-TBXZ,30,Male,Human Resources,HR Executive,3,72860,0,No,Travel_Rarely,Divorced,High School,3,9,2,3,3,0,19,No
+9692-JOQT,33,Male,Sales,Manager,3,65956,4,No,Travel_Rarely,Married,Bachelor,4,17,3,2,2,0,26,No
+2527-NDXX,24,Female,Research & Development,Laboratory Technician,1,32950,2,No,Travel_Frequently,Divorced,Master,3,5,3,2,3,1,15,Yes
+2773-LRLD,32,Male,Operations,Operations Analyst,3,85051,0,Yes,Non-Travel,Single,Bachelor,2,5,2,1,4,0,11,Yes
+1502-CXQG,30,Male,Research & Development,Research Scientist,2,43544,3,Yes,Travel_Rarely,Single,Master,0,7,2,2,3,2,10,Yes
+8043-DJVV,37,Male,Sales,Sales Executive,3,71919,9,Yes,Travel_Rarely,Married,Bachelor,2,6,2,3,3,2,33,Yes
+1693-NAOC,27,Male,Operations,Operations Analyst,3,70016,7,No,Travel_Rarely,Divorced,Master,3,16,3,3,2,2,15,No
+6562-HKYF,34,Female,Research & Development,Research Director,4,152550,8,Yes,Travel_Rarely,Married,Bachelor,2,7,3,3,3,0,23,No
+6295-UKEO,30,Female,Research & Development,Research Scientist,3,78088,10,Yes,Travel_Rarely,Married,Master,3,22,2,3,4,2,31,No
+1672-OZSU,39,Other,Research & Development,Research Director,4,165081,9,Yes,Travel_Frequently,Married,Master,0,10,2,4,2,0,25,Yes
+6482-CKDR,28,Male,Sales,Sales Representative,1, ,3,No,Travel_Rarely,Single,PhD,4,1,4,3,4,3,37,No
+9624-CUVN,38,Female,Sales,Sales Representative,2,46783,9,Yes,Travel_Rarely,Divorced,High School,5,1,1,2,3,1,30,Yes
+3712-XOBN,32,Female,Research & Development,Research Director,5,173484,7,No,Travel_Frequently,Divorced,Bachelor,1,3,3,3,3,2,16,No
+3655-GZTE,37,Male,Operations,Coordinator,2,58726,4,No,Travel_Frequently,Married,Master,0,20,2,2,2,4,26,No
+4862-MCLH,30,Male,Research & Development,Manager,5,256167,7,No,Travel_Rarely,Single,Bachelor,4,18,4,3,3,3,26,No
+2821-YJHJ,37,Male,Research & Development,Laboratory Technician,2,53903,9,No,Travel_Frequently,Married,High School,1,10,3,3,2,2,36,No
+9316-RAMP,33,Male,Research & Development,Research Scientist,3,85119,8,No,Travel_Frequently,Single,Bachelor,1,1,1,3,3,2,16,No
+3986-ZECW,43,Female,Operations,Operations Analyst,3,69473,14,No,Travel_Frequently,Married,High School,2,29,1,3,2,1,26,No
+8204-MKFP,32,Male,Sales,Sales Executive,4,166033,9,Yes,Travel_Rarely,Married,Bachelor,4,1,1,2,2,0,28,No
+6776-TNIU,27,Male,Human Resources,Manager,3,66476,5,Yes,Non-Travel,Single,Bachelor,3,25,2,4,1,2,29,No
+8273-YCSE,44,Male,Sales,Sales Executive,4,125278,8,No,Travel_Rarely,Single,Master,3,1,4,2,1,3,10,Yes
+3828-WOCZ,26,Male,Sales,Manager,4,113981,5,Yes,Travel_Frequently,Single,Bachelor,4,38,3,2,3,2,12,Yes
+3126-TCCJ,32,Female,Research & Development,Research Director,5,276133,5,No,Travel_Rarely,Single,Bachelor,2,14,2,4,2,2,5,No
+1907-DQEJ,41,Male,Research & Development,Research Scientist,2,45513,14,No,Travel_Rarely,Married,Bachelor,1,12,4,1,3,0,19,No
+1674-ACBU,26,Female,Operations,Coordinator,1,36780,6,No,Non-Travel,Single,Master,1,11,1,2,3,1,26,Yes
+3353-KWKX,34,Male,Human Resources,Recruiter,2,52273,9,Yes,Travel_Rarely,Married,Bachelor,1,7,4,1,2,1,13,No
+9163-QOPJ,24,Male,Sales,Sales Representative,2,41112,0,No,Non-Travel,Single,Bachelor,5,17,4,3,3,0,12,No
+7563-BSRG,28,Male,Research & Development,Research Scientist,3,86502,8,Yes,Non-Travel,Married,Master,6,6,2,3,3,7,28,No
+8761-QOET,45,Female,Operations,Coordinator,2,47400,12,No,Travel_Rarely,Single,Bachelor,1,3,4,3,3,2,35,No
+1436-TPIU,35,Female,Operations,Manager,5,240966,12,No,Travel_Rarely,Single,Bachelor,2,6,2,2,,2,26,No
+8726-XXBW,39,Female,Research & Development,Laboratory Technician,2,50113,11,No,Travel_Rarely,Single,Master,6,14,3,4,2,0,13,No
+5876-YJWG,38,Female,Sales,Sales Executive,3,62509,15,No,Travel_Rarely,Divorced,Master,3,5,2,3,2,1,13,No
+4310-RIRW,36,Male,Research & Development,Laboratory Technician,1,28735,6,No,Travel_Frequently,Married,Master,2,1,2,4,4,0,13,No
+4267-YJKJ,30,Male,Sales,Manager,3,59380,6,No,Travel_Rarely,Divorced,PhD,4,1,2,3,4,0,21,No
+2758-KJOU,33,Female,Sales,Sales Executive,2,43575,9,No,Travel_Rarely,Married,Master,4,1,1,4,4,2,14,No
+9442-KCMV,36,Female,Research & Development,Manager,4,142270,12,No,Travel_Rarely,Single,High School,2,9,1,2,2,3,0,No
+6095-WDUJ,27,Female,Research & Development,Laboratory Technician,1,37827,2,No,Travel_Frequently,Single,Master,2,7,3,3,3,2,7,Yes
+2838-BRQG,29,Male,Sales,Sales Representative,2,50754,4,No,Travel_Rarely,Married,High School,0,7,3,2,1,0,22,No
+2196-BNLW,37,Female,Research & Development,Manager,3,63011,12,No,Travel_Frequently,Divorced,Bachelor,4,1,2,1,4,2,31,No
+3178-ULDF,30,Male,Human Resources,HR Executive,2,46564,4,No,Travel_Rarely,Single,Master,1,18,4,3,1,2,27,No
+1256-HGCD,30,Male,Sales,Sales Executive,4,109067,9,Yes,Non-Travel,Married,Bachelor,0,18,2,3,3,2,4,No
+5944-EVQH,24,Male,Research & Development,Laboratory Technician,1,41182,3,No,Travel_Frequently,Married,Bachelor,0,23,3,4,2,2,16,No
+7761-NRQE,22,Female,Research & Development,Laboratory Technician,2,58178,2,Yes,Travel_Rarely,Single,Bachelor,2,18,3,3,3,1,41,No
+6455-JAGG,32,Male,Human Resources,Recruiter,2,45265,4,No,Travel_Rarely,Married,Master,0,26,3,4,3,0,23,No
+6126-NBSH,30,Male,Operations,Coordinator,2,45406,6,No,Non-Travel,Married,Master,5,10,3,3,2,2,3,No
+9954-PFRU,34,Male,Human Resources,HR Executive,2,60877,5,Yes,Travel_Frequently,Married,Bachelor,0,3,3,3,3,0,37,Yes
+9673-XIRJ,31,Female,Research & Development,Manager,5,221951,3,Yes,Travel_Rarely,Married,Bachelor,7,32,2,2,3,3,36,Yes
+2320-UUYB,35,Male,Research & Development,Research Scientist,3,74055,8,No,Travel_Rarely,Divorced,High School,4,14,4,4,3,4,27,No
+9897-SVBF,23,Female,Human Resources,Recruiter,1,30240,0,Yes,Travel_Rarely,Divorced,Bachelor,0,5,1,4,3,0,40,No
+6666-BDNH,32,Female,Operations,Coordinator,2,51909,6,Yes,Travel_Rarely,Married,Bachelor,0,23,2,2,1,0,21,No
+3527-XMKL,31,Female,Research & Development,Laboratory Technician,2,49482,1,No,Travel_Rarely,Married,High School,3,1,4,1,2,1,10,No
+4977-SQFV,35,Male,Research & Development,Laboratory Technician,2,46595,9,No,Travel_Rarely,Divorced,Master,1,5,1,1,2,3,28,No
+8212-KNUT,28,Male,Research & Development,Research Scientist,2,56167,5,No,Non-Travel,Single,Bachelor,4,14,4,2,4,1,11,No
+1440-XOWG,25,Male,Sales,Sales Representative,1,38341,0,Yes,Travel_Frequently,Single,Master,5,11,2,3,4,0,17,No
+6890-WZRT,24,Male,Sales,Sales Representative,1,41771,4,No,Travel_Rarely,Single,PhD,2,19,3,3,3,2,23,No
+8303-LMOY,34,Male,Sales,Sales Executive,2,63604,7,Yes,Non-Travel,Married,Bachelor,3,22,3,2,3,3,18,No
+2885-AKUD,28,Male,Sales,Sales Representative,1,34469,1,No,Travel_Frequently,Married,Master,5,11,2,2,1,0,0,Yes
+5560-YWZZ,34,Male,Research & Development,Laboratory Technician,1,34853,7,No,Travel_Rarely,Married,Bachelor,1,20,1,3,3,4,36,No
+6131-DHJD,33,Male,Research & Development,Research Director,5,228970,9,No,Travel_Frequently,Divorced,Bachelor,3,17,2,1,2,1,30,Yes
+3236-GMRQ,33,Male,Sales,Sales Executive,3,59142,12,No,Travel_Rarely,Married,Bachelor,0,16,3,3,1,2,38,No
+7010-RYBY,44,Other,Sales,Sales Executive,3,94975,13,No,Travel_Rarely,Single,Bachelor,1,13,4,3,2,2,13,No
+8015-FTEZ,25,Female,Research & Development,Laboratory Technician,1,41706,4,No,Travel_Rarely,Divorced,Bachelor,3,8,3,2,1,1,19,No
+3174-HEWK,39,Female,Operations,Manager,5,200225,9,Yes,Travel_Frequently,Single,Bachelor,0,6,2,3,3,0,0,No
+2526-XOUV,41,Female,Sales,Manager,5,185201,17,No,Travel_Rarely,Married,Master,5,3,1,3,4,0,49,No
+8479-ANGW,46,Male,Human Resources,Manager,4,106028,14,No,Non-Travel,Married,Bachelor,6,10,3,3,1,2,14,No
+3174-SHQV,28,Female,Sales,Sales Representative,2,41558,0,No,Travel_Frequently,Married,Bachelor,5,24,3,1,4,0,31,Yes
+3688-OLXG,30,Female,Sales,Sales Representative,2,44804,4,Yes,Travel_Frequently,Married,Bachelor,7,12,2,3,3,3,39,Yes
+1439-VJGQ,39,Female,Sales,Sales Representative,2, ,8,Yes,Travel_Rarely,Single,Bachelor,8,10,1,4,,0,10,No
+2195-ASCA,36,Male,Research & Development,Laboratory Technician,1,38740,9,No,Travel_Rarely,Single,Bachelor,6,15,4,4,2,1,24,No
+2083-JWNX,33,Female,Human Resources,Recruiter,1,32330,7,No,Travel_Frequently,Married,Master,5,31,3,3,3,3,25,No
+5403-XDYA,40,Female,Research & Development,Research Scientist,2,53287,6,Yes,Non-Travel,Married,High School,1,23,1,3,1,1,11,No
+1201-HBPL,25,Male,Research & Development,Laboratory Technician,1,32505,3,No,Travel_Frequently,Married,High School,0,12,1,4,4,0,26,No
+5625-YJKC,34,Female,Sales,Sales Representative,1,33156,4,No,Non-Travel,Single,Master,1,13,4,1,3,2,15,No
+1157-KAYV,42,Female,Research & Development,Research Director,5,148385,14,No,Travel_Frequently,Married,PhD,0,10,2,4,1,4,27,No
+2226-SSBN,36,Female,Sales,Sales Representative,2,56178,7,No,Travel_Rarely,Married,Bachelor,0,7,1,3,2,3,18,No
+4401-OJOI,35,Female,Operations,Coordinator,2,49100,2,Yes,Travel_Rarely,Married,Bachelor,2,39,1,2,2,2,22,Yes
+3290-DABY,29,Male,Human Resources,Recruiter,2,45694,3,No,Travel_Rarely,Married,Master,0,25,4,2,1,0,41,No
+3752-SNXM,37,Male,Sales,Sales Executive,3,94314,10,Yes,Travel_Rarely,Married,Bachelor,2,11,2,1,2,3,33,No
+9907-ZAMZ,32,Female,Sales,Sales Executive,3,58964,6,No,Travel_Rarely,Single,Bachelor,4,4,3,2,2,1,24,No
+4951-IRZX,24,Male,Research & Development,Manager,3,98475,4,Yes,Travel_Rarely,Married,Master,0,4,2,3,2,4,44,No
+9064-RJFP,32,Male,Research & Development,Laboratory Technician,1,39290,9,No,Travel_Rarely,Single,Master,5,20,1,1,3,1,37,No
+2188-LWVM,41,Female,Sales,Sales Executive,3,93544,10,No,Travel_Rarely,Divorced,Master,3,6,3,2,2,1,20,No
+7415-YSBF,40,Male,Sales,Manager,5,254122,12,Yes,Non-Travel,Married,Master,2,9,4,2,2,3,5,No
+2110-LIZD,27,Female,Operations,Coordinator,2,48332,0,No,Travel_Rarely,Married,Master,2,7,1,4,2,0,10,Yes
+3787-MFXC,42,Male,Sales,Manager,3, ,3,No,Travel_Rarely,Married,High School,0,21,3,4,3,3,20,No
+5872-HDBM,38,Female,Sales,Manager,3,81128,8,No,Travel_Rarely,Married,Bachelor,1,13,3,3,4,4,20,No
+7078-MLFO,40,Female,Research & Development,Research Scientist,3,86004,9,Yes,Travel_Rarely,Single,PhD,4,1,4,2,3,5,14,No
+8779-SHPJ,39,Male,Research & Development,Manager,5,288689,12,Yes,Non-Travel,Married,PhD,3,18,1,1,3,2,29,Yes
+5225-KXZC,39,Female,Research & Development,Research Scientist,3,83915,11,No,Travel_Frequently,Married,High School,2,1,1,1,3,2,7,No
+9775-LNIM,39,Female,Sales,Sales Executive,3,87012,9,Yes,Non-Travel,Married,Bachelor,7,3,1,4,,4,19,No
+2609-HEJX,35,Male,Sales,Manager,4,153767,9,No,Travel_Rarely,Single,Bachelor,4,13,3,2,3,4,18,No
+1474-FGGB,32,Male,Research & Development,Research Scientist,3,84771,6,Yes,Travel_Rarely,Married,Bachelor,5,3,2,2,4,0,22,No
+7333-BFSY,35,Male,Human Resources,Manager,5,261048,11,No,Travel_Frequently,Married,High School,0,14,3,4,3,1,14,No
+5511-NMLO,41,Male,Research & Development,Research Scientist,3,89057,8,No,Travel_Rarely,Married,Master,2,18,2,2,3,2,39,No
+9475-YHBZ,29,Female,Operations,Manager,4,166210,7,Yes,Travel_Rarely,Married,High School,0,7,3,2,3,2,19,No
+6873-QJFV,27,Male,Operations,Coordinator,1,40777,6,No,Non-Travel,Single,Bachelor,4,5,4,2,3,0,16,Yes
+2166-PGQD,30,Female,Operations,Operations Analyst,3,70679,2,No,Non-Travel,Divorced,High School,8,14,2,4,,2,26,Yes
+8406-IGYY,32,Female,Research & Development,Manager,4,118918,4,No,Travel_Rarely,Married,Bachelor,7,6,3,3,1,3,42,No
+6641-JEDM,30,Female,Sales,Sales Representative,1,36349,7,No,Non-Travel,Divorced,Bachelor,6,8,4,4,2,1,28,No
+3149-GXAS,32,Male,Sales,Sales Representative,1,37768,9,Yes,Travel_Rarely,Divorced,High School,1,14,2,3,2,0,21,No
+2654-VQIT,26,Male,Sales,Sales Representative,1,34968,1,No,Travel_Frequently,Divorced,PhD,6,8,3,4,3,0,26,No
+4842-AAVC,33,Male,Human Resources,Manager,5, ,11,No,Travel_Frequently,Married,PhD,6,17,4,4,2,1,16,No
+1751-AEVU,32,Female,Research & Development,Research Scientist,3,73508,11,Yes,Travel_Rarely,Married,Master,0,3,4,2,1,2,24,No
+3611-DNSP,23,Female,Operations,Operations Analyst,2,59359,3,No,Non-Travel,Single,Bachelor,2,13,3,1,4,0,2,No
+4669-VKQQ,29,Female,Sales,Sales Executive,3,72240,7,No,Travel_Rarely,Divorced,High School,5,22,4,4,1,0,41,No
+4946-KIBQ,33,Male,Research & Development,Research Director,5,152323,10,No,Travel_Rarely,Divorced,Master,2,13,3,4,3,3,39,No
+4389-UVOK,29,Male,Research & Development,Laboratory Technician,1,38033,7,No,Travel_Rarely,Married,Master,0,4,3,3,2,2,35,Yes
+3689-PEWX,39,Female,Operations,Coordinator,1,38940,13,No,Travel_Rarely,Married,PhD,0,4,2,3,4,3,31,No
+1795-RNSP,33,Female,Human Resources,Manager,3,82328,7,No,Travel_Rarely,Divorced,Bachelor,2,10,2,2,2,2,14,No
+3263-NTWX,39,Other,Sales,Manager,5,168124,7,No,Travel_Rarely,Married,Master,0,1,3,3,2,1,30,No
+7839-VXRJ,33,Female,Operations,Operations Analyst,2,443980,6,No,Travel_Rarely,Married,Bachelor,5,9,3,1,3,4,13,Yes
+4675-XURM,43,Male,Research & Development,Manager,5,273938,16,No,Travel_Rarely,Single,High School,0,1,4,4,4,1,17,No
+9955-XTGY,35,Female,Operations,Coordinator,2,51305,9,No,Travel_Rarely,Single,High School,4,12,3,1,2,2,33,No
+1833-YUTV,37,Male,Research & Development,Manager,5,172371,16,Yes,Travel_Rarely,Married,Bachelor,3,18,2,2,2,3,22,No
+1144-DVLO,36,Female,Research & Development,Research Director,4,156039,15,No,Travel_Rarely,Married,Master,7,1,2,1,4,0,37,No
+9419-CDFY,37,Male,Sales,Sales Representative,1,41287,10,Yes,Travel_Frequently,Divorced,Master,3,9,3,1,3,5,27,Yes
+5127-RCSH,29,Female,Human Resources,HR Executive,3,77789,6,No,Travel_Rarely,Single,Bachelor,3,31,1,3,2,5,34,Yes
+8170-MMVA,27,Female,Sales,Sales Executive,2,53949,1,No,Non-Travel,Divorced,Master,3,12,4,1,1,0,11,No
+2394-JGXX,34,Male,Human Resources,Recruiter,2,55714,12,Yes,Travel_Rarely,Single,Bachelor,4,12,3,3,1,3,0,No
+5107-DGXS,29,Male,Sales,Sales Executive,2,44257,5,No,Travel_Rarely,Single,Master,0,5,4,2,2,3,26,No
+5533-LEVX,30,Male,Research & Development,Research Scientist,3,80445,6,No,Non-Travel,Married,Bachelor,2,15,1,1,3,1,19,Yes
+7637-YSGB,32,Male,Sales,Sales Executive,4,143594,11,No,Travel_Rarely,Married,Bachelor,0,12,4,4,3,3,29,No
+3935-SSVE,43,Female,Operations,Operations Analyst,3,66659,14,No,Travel_Rarely,Single,Bachelor,4,14,3,1,4,2,20,No
+5480-XISR,36,Male,Sales,Sales Executive,3,71924,12,No,Travel_Rarely,Married,Master,0,13,3,1,2,0,37,No
+4062-FLTW,35,Female,Operations,Operations Analyst,3,68428,10,Yes,Travel_Frequently,Married,High School,3,19,1,3,1,0,36,Yes
+3949-QMTS,36,Female,Sales,Manager,5,278989,9,No,Travel_Rarely,Divorced,Bachelor,3,7,3,2,3,3,15,No
+4765-MMED,36,Female,Research & Development,Research Scientist,3,80193,10,No,Travel_Rarely,Single,High School,7,21,1,4,3,4,13,No
+7892-LBWQ,30,Male,Sales,Manager,4,142831,6,No,Travel_Rarely,Married,Bachelor,4,6,4,2,2,0,17,No
+2930-QAMU,31,Female,Research & Development,Manager,4,149558,8,No,Travel_Rarely,Married,Master,1,1,3,2,3,1,33,No
+6024-SLYW,26,Female,Research & Development,Laboratory Technician,1,31002,2,No,Travel_Rarely,Single,Master,6,32,1,1,2,0,33,Yes
+4633-LCTB,28,Female,Operations,Manager,4,156092,6,No,Travel_Frequently,Married,Bachelor,0,14,1,3,3,1,13,No
+3776-VBLH,36,Male,Sales,Manager,3,79685,8,No,Travel_Frequently,Married,High School,5,1,2,4,2,3,16,No
+1076-IFNQ,31,Male,Research & Development,Laboratory Technician,2,51834,6,No,Travel_Rarely,Married,Bachelor,2,12,3,3,4,1,33,No
+8896-DICM,26,Female,Sales,Manager,5,214991,5,No,Travel_Rarely,Married,Bachelor,1,22,1,2,2,3,15,No
+4115-PXGH,39,Male,Operations,Manager,3,90294,9,Yes,Travel_Rarely,Divorced,Bachelor,1,26,4,2,2,3,0,No
+5501-PFYQ,35,Female,Research & Development,Laboratory Technician,1,35035,7,No,Travel_Frequently,Married,PhD,0,15,1,2,3,2,14,Yes
+9987-IHIP,32,Male,Human Resources,Recruiter,1,41559,3,Yes,Travel_Rarely,Married,Bachelor,0,18,2,2,2,1,28,Yes
+3450-PZAF,28,Female,Sales,Sales Representative,2,48765,4,No,Travel_Rarely,Single,Bachelor,1,15,2,3,4,1,22,No
+4259-SSUU,36,Male,Sales,Manager,4, ,6,No,Travel_Rarely,Single,High School,3,15,3,3,4,0,12,Yes
+3654-KHKK,31,Male,Sales,Manager,5,190843,9,No,Non-Travel,Married,Bachelor,2,1,4,3,1,3,25,Yes
+8752-RBAY,41,Male,Research & Development,Manager,3,75321,12,Yes,Travel_Frequently,Married,High School,5,13,2,4,4,6,25,No
+9856-IROE,27,Male,Human Resources,HR Executive,2,49570,5,No,Travel_Rarely,Divorced,Bachelor,4,16,2,1,1,0,2,Yes
+5698-PRAW,37,Male,Human Resources,Manager,4,145367,8,No,Travel_Rarely,Divorced,Bachelor,0,9,4,2,1,3,5,No
+9464-YZTZ,33,Male,Sales,Sales Representative,2,54012,10,No,Travel_Rarely,Single,Bachelor,5,15,2,1,2,3,18,No
+3468-APGK,36,Male,Sales,Manager,4,148735,14,No,Travel_Rarely,Single,High School,1,18,4,4,1,2,44,No
+5078-MYOH,29,Female,Operations,Coordinator,2,48561,5,No,Non-Travel,Married,Master,1,11,3,2,,1,39,No
+4866-UNKA,30,Male,Research & Development,Laboratory Technician,1,37671,3,No,Travel_Rarely,Single,Bachelor,2,9,4,3,1,3,12,No
+3521-WRZD,31,Male,Research & Development,Laboratory Technician,2,49795,3,Yes,Non-Travel,Single,Bachelor,2,6,2,2,3,3,18,No
+3627-CQEO,33,Male,Research & Development,Laboratory Technician,2,59425,1,No,Travel_Rarely,Single,Bachelor,2,28,2,3,3,0,17,Yes
+5638-KNUK,41,Male,Research & Development,Research Scientist,2,44049,9,Yes,Travel_Rarely,Single,Bachelor,0,4,1,2,3,2,49,No
+2310-OZUB,38,Male,Research & Development,Research Director,5,214063,14,No,Travel_Frequently,Married,Bachelor,4,17,2,2,3,4,27,No
+3931-RXRN,35,Other,Operations,Manager,5,169887,14,Yes,Travel_Rarely,Married,High School,1,15,2,4,2,0,8,No
+6299-THSR,48,Male,Research & Development,Manager,5,241684,11,No,Travel_Rarely,Single,PhD,3,10,4,1,4,0,30,No
+5521-RQRS,28,Male,Human Resources,Recruiter,1,32758,6,Yes,Travel_Rarely,Single,Bachelor,4,16,3,3,4,6,16,Yes
+5921-BXZS,33,Female,Research & Development,Manager,4,156650,6,Yes,Travel_Frequently,Single,High School,5,6,1,3,2,0,29,Yes
+4617-EBVX,32,Male,Human Resources,Manager,5,160722,10,No,Travel_Rarely,Single,Bachelor,1,18,3,3,3,3,26,No
+9589-HHCI,38,Female,Operations,Coordinator,1,32823,8,No,Travel_Frequently,Married,Bachelor,4,16,2,4,2,1,6,No
+3555-YXCD,35,Male,Operations,Coordinator,1,29558,1,No,Travel_Rarely,Married,Bachelor,1,11,3,3,2,1,21,No
+9631-BIFB,37,Male,Research & Development,Manager,5,232452,10,No,Non-Travel,Married,High School,2,19,4,3,3,3,14,No
+8940-TRCF,37,Female,Research & Development,Manager,5,186700,11,No,Travel_Rarely,Married,Bachelor,3,37,3,4,3,4,40,No
+1482-RIHE,34,Female,Research & Development,Research Scientist,2,55912,10,Yes,Travel_Rarely,Married,PhD,2,7,2,1,3,4,35,No
+3262-JWWQ,27,Male,Human Resources,HR Executive,2,517250,3,No,Travel_Rarely,Divorced,High School,0,34,4,2,3,2,29,No
+3489-YGDE,27,Female,Research & Development,Manager,5,179221,7,Yes,Travel_Rarely,Single,High School,1,1,2,2,3,0,25,Yes
+4707-BNYA,25,Male,Human Resources,Manager,3,92303,0,No,Non-Travel,Single,Bachelor,3,21,1,3,2,0,16,No
+9784-QUWZ,35,Male,Research & Development,Laboratory Technician,2,48703,7,No,Travel_Rarely,Single,Bachelor,2,10,2,4,3,4,34,No
+1893-WQEO,41,Female,Operations,Operations Analyst,2,48647,11,No,Travel_Rarely,Married,Master,3,9,2,3,3,1,32,No
+8362-ULCQ,37,Male,Sales,Manager,5,163924,9,No,Non-Travel,Divorced,Bachelor,2,12,2,3,4,1,18,No
+3960-DEGA,30,Female,Sales,Sales Representative,2,52891,7,Yes,Travel_Frequently,Married,Bachelor,7,13,2,3,4,0,24,Yes
+6718-BEBV,36,Male,Sales,Sales Executive,3,82867,9,No,Travel_Frequently,Single,Master,3,1,4,1,2,1,26,No
+7208-CYNR,26,Other,Research & Development,Research Scientist,2,55308,4,No,Travel_Rarely,Single,Bachelor,0,13,4,4,2,2,14,No
+6797-ETSP,32,Male,Sales,Sales Executive,3,67768,11,Yes,Travel_Rarely,Single,Master,4,5,1,2,3,2,14,Yes
+4296-WJIZ,29,Female,Research & Development,Research Scientist,3,79050,6,No,Travel_Frequently,Married,Master,0,13,1,1,2,4,0,No
+8577-ZNXB,32,Male,Operations,Coordinator,2,60156,6,No,Travel_Rarely,Married,Master,2,4,1,3,2,1,32,Yes
+6050-WKWB,31,Male,Research & Development,Laboratory Technician,1,30450,10,No,Travel_Rarely,Married,High School,4,1,1,2,3,4,29,No
+2609-QVEG,38,Male,Operations,Operations Analyst,2,41916,15,No,Travel_Rarely,Single,Master,0,5,4,2,2,1,17,No
+6228-YOVD,33,Male,Research & Development,Laboratory Technician,1, ,6,No,Travel_Rarely,Single,Bachelor,5,17,2,2,1,2,4,Yes
+1881-CNMF,38,Female,Sales,Manager,5,254442,14,No,Travel_Frequently,Single,PhD,1,7,4,4,3,1,23,No
+8625-PHHE,32,Male,Operations,Operations Analyst,3,90649,12,No,Travel_Rarely,Married,Bachelor,4,26,3,1,1,0,31,No
+2162-ZJRO,22,Female,Research & Development,Research Scientist,2,57906,0,No,Travel_Frequently,Married,Master,4,13,1,4,3,0,40,No
+8584-KRDO,25,Female,Research & Development,Manager,3,70114,5,No,Travel_Rarely,Married,High School,3,1,3,3,2,0,18,No
+4369-VKJS,34,Female,Operations,Operations Analyst,3,80625,7,No,Non-Travel,Divorced,High School,2,12,3,4,1,4,22,No
+1510-HNWS,32,Male,Research & Development,Research Scientist,3,63146,10,No,Non-Travel,Married,Bachelor,3,9,1,3,2,3,35,No
+3224-CEUZ,25,Female,Research & Development,Research Scientist,3,75124,5,Yes,Travel_Rarely,Married,Bachelor,4,10,4,3,1,0,13,Yes
+8917-WLDS,31,Female,Sales,Sales Executive,2,46147,3,No,Travel_Rarely,Single,Bachelor,1,1,3,3,3,0,2,No
+1176-POQP,35,Male,Sales,Sales Executive,3,92146,14,No,Travel_Frequently,Single,High School,3,13,4,4,3,2,25,No
+2351-EQCZ,34,Female,Research & Development,Laboratory Technician,2,60023,9,No,Travel_Frequently,Married,Bachelor,3,18,3,1,4,0,38,No
+9125-YNYM,37,Female,Research & Development,Research Scientist,2,58885,8,Yes,Travel_Rarely,Married,Bachelor,5,12,2,3,3,1,7,Yes
+8122-AJZO,35,Male,Research & Development,Research Scientist,2,53431,9,No,Travel_Rarely,Married,Master,0,7,3,2,3,5,24,No
+3947-KRAV,31,Female,Research & Development,Laboratory Technician,2,48082,8,Yes,Travel_Rarely,Married,PhD,3,23,3,3,1,1,0,No
+3128-MVYU,28,Female,Sales,Manager,3,81635,6,No,Travel_Rarely,Married,Master,2,17,1,3,2,3,20,No
+5336-FOCP,38,Male,Human Resources,Recruiter,2,44805,9,No,Non-Travel,Single,High School,5,6,2,4,2,4,18,No
+1619-VMIE,41,Male,Sales,Manager,5, ,11,No,Travel_Frequently,Married,Bachelor,1,1,1,3,4,0,17,Yes
+2485-LRKC,34,Male,Operations,Manager,4,101752,8,No,Non-Travel,Single,Bachelor,3,2,1,2,3,4,8,No
+9015-MCZR,33,Female,Sales,Sales Executive,3,84677,8,No,Travel_Rarely,Single,Bachelor,4,4,3,2,1,3,21,Yes
+1750-HWUE,33,Male,Research & Development,Research Director,5,148954,12,No,Travel_Rarely,Single,Bachelor,0,14,4,3,2,0,32,No
+9943-EKZG,36,Female,Operations,Operations Analyst,3,74555,9,Yes,Travel_Rarely,Single,High School,1,6,1,4,1,1,49,No
+5648-NWZZ,36,Male,Operations,Operations Analyst,2,43840,9,No,Travel_Rarely,Single,Bachelor,3,16,2,3,2,1,13,No
+2567-TLYR,33,Male,Sales,Sales Executive,4,137338,7,No,Travel_Rarely,Married,Master,1,6,2,2,3,5,22,No
+9804-FFZA,27,Female,Sales,Sales Representative,1,37476,5,No,Travel_Frequently,Married,High School,4,18,2,3,3,1,14,No
+3374-GTOF,22,Male,Research & Development,Laboratory Technician,1,39199,0,Yes,Travel_Rarely,Divorced,Bachelor,0,28,3,3,3,0,16,No
+4763-CNQP,30,Male,Operations,Coordinator,2,45426,8,No,Travel_Rarely,Divorced,Bachelor,0,11,4,1,3,2,21,No
+1550-NQMP,31,Male,Operations,Operations Analyst,2,56099,8,No,Travel_Rarely,Married,Master,1,13,3,4,3,2,35,No
+7641-FZLU,45,Female,Sales,Sales Executive,4,123412,16,Yes,Non-Travel,Single,Master,3,28,3,1,4,2,34,No
+1844-DMLO,22,Female,Sales,Sales Executive,2,43045,2,No,Travel_Rarely,Single,Master,5,2,3,3,2,0,33,No
+1892-CLLO,27,Female,Sales,Sales Executive,2,49944,3,No,Travel_Frequently,Single,PhD,0,19,1,2,2,3,45,No
+2260-DFID,26,Male,Sales,Sales Executive,2,53988,6,Yes,Travel_Rarely,Married,Master,7,19,2,4,3,6,13,No
+6346-PSVW,36,Male,Sales,Sales Executive,3,67620,8,No,Non-Travel,Single,High School,1,7,4,3,2,2,24,No
+3514-FHDB,34,Male,Human Resources,HR Executive,3,69727,10,No,Travel_Rarely,Single,Bachelor,4,8,3,1,2,2,22,No
+9313-KUWJ,30,Male,Sales,Sales Representative,1,29572,7,No,Travel_Rarely,Single,High School,2,7,2,2,3,3,16,Yes
+9625-HZYI,25,Male,Research & Development,Laboratory Technician,2,50790,0,No,Travel_Rarely,Married,Master,2,3,2,1,2,0,17,No
+4533-XOXN,32,Female,Operations,Coordinator,2,43160,6,No,Non-Travel,Single,Bachelor,0,5,1,3,2,3,16,Yes
+8571-WSYE,36,Male,Research & Development,Manager,4,109882,9,No,Travel_Rarely,Married,High School,7,7,3,3,4,0,10,No
+5009-ADYI,36,Female,Sales,Manager,5,227919,11,No,Travel_Frequently,Married,Bachelor,1,15,1,2,4,0,16,No
+3675-BILN,39,Female,Sales,Manager,3,89813,12,Yes,Travel_Rarely,Single,Bachelor,4,1,2,3,3,1,35,No
+1211-EQJL,36,Female,Operations,Operations Analyst,2,59735,8,No,Travel_Frequently,Single,Bachelor,4,12,3,1,3,2,16,No
+8856-LJWL,37,Other,Research & Development,Research Scientist,3,62762,11,No,Travel_Frequently,Married,Bachelor,0,19,1,1,3,1,15,Yes
+9412-SBPD,28,Female,Human Resources,Recruiter,2,44519,4,No,Travel_Rarely,Married,High School,0,32,2,2,3,3,12,No
+4962-QSCD,37,Female,Operations,Manager,5,215198,13,No,Travel_Rarely,Married,Bachelor,1,21,2,4,2,6,15,No
+4728-NDYK,29,Female,Research & Development,Laboratory Technician,1, ,2,No,Travel_Rarely,Married,Master,6,15,2,4,2,0,15,No
+8793-VLFA,30,Male,Human Resources,HR Executive,2,48686,9,No,Non-Travel,Single,Master,2,17,2,4,2,1,23,No
+5472-YZZU,40,Female,Human Resources,HR Executive,3,62521,12,No,Travel_Rarely,Divorced,High School,4,17,1,2,3,3,10,No
+5960-TTDY,31,Male,Research & Development,Manager,4,106840,7,No,Non-Travel,Single,PhD,0,20,2,2,2,0,19,No
+5965-WFPN,34,Male,Research & Development,Research Director,5,215515,11,No,Travel_Rarely,Married,High School,3,5,3,3,2,0,16,Yes
+1739-ELLZ,35,Female,Operations,Coordinator,2,42892,9,Yes,Travel_Rarely,Married,High School,3,9,1,3,1,2,15,No
+7900-IAWP,28,Male,Sales,Manager,4,143252,7,Yes,Travel_Rarely,Single,Master,4,5,2,3,4,4,52,Yes
+9779-GJIB,22,Male,Research & Development,Research Scientist,2,55142,1,Yes,Travel_Rarely,Single,Bachelor,6,20,3,2,3,0,17,Yes
+9443-OVYR,30,Male,Research & Development,Laboratory Technician,1,34542,3,No,Travel_Rarely,Single,Master,2,1,3,2,2,3,15,Yes
+5919-NNKC,32,Male,Sales,Manager,4,121911,5,Yes,Travel_Rarely,Married,Master,0,8,3,1,2,4,28,No
+3883-UBXP,33,Female,Operations,Coordinator,1,40555,4,No,Non-Travel,Married,Master,5,13,3,1,3,4,38,No
+9605-IPCH,35,Male,Sales,Manager,4,104988,14,No,Travel_Rarely,Married,PhD,2,24,3,2,4,4,17,No
+5550-ZELP,30,Male,Sales,Manager,3,91063,4,Yes,Non-Travel,Single,Bachelor,3,3,4,3,,4,8,No
+8248-MAMI,40,Male,Research & Development,Manager,3,69736,15,No,Travel_Frequently,Single,Bachelor,3,2,3,4,2,4,0,Yes
+3627-WIQC,38,Male,Research & Development,Research Director,5,228222,10,No,Travel_Rarely,Married,Bachelor,4,17,3,4,4,4,25,No
+7722-ZKOP,24,Male,Operations,Coordinator,1,35155,0,Yes,Non-Travel,Divorced,Master,7,5,3,3,4,0,30,No
+3764-BMTN,37,Male,Sales,Sales Representative,2,57014,9,No,Travel_Frequently,Single,Bachelor,3,28,2,3,2,4,15,No
+4385-TGJX,34,Male,Sales,Sales Executive,3,77674,7,Yes,Travel_Rarely,Single,High School,7,1,2,2,2,2,8,Yes
+1962-BKHP,42,Female,Human Resources,Manager,5,175512,16,No,Travel_Rarely,Married,Bachelor,2,1,2,3,4,2,16,No
+3161-CKWQ,38,Female,Sales,Sales Representative,2,56452,7,No,Travel_Rarely,Divorced,Bachelor,2,20,4,2,4,0,23,No
+8208-BGEB,35,Male,Research & Development,Laboratory Technician,2,50888,9,No,Non-Travel,Single,Bachelor,6,11,2,2,2,5,15,No
+9335-ISVS,28,Female,Research & Development,Manager,3,86425,7,No,Non-Travel,Married,Master,0,19,4,4,2,2,42,No
+8439-UITV,34,Male,Research & Development,Manager,5,266963,8,No,Travel_Rarely,Divorced,Master,0,16,3,3,1,8,3,No
+4933-YMCA,36,Male,Operations,Coordinator,2,50799,13,No,Travel_Frequently,Married,Master,0,1,3,3,4,1,7,No
+7922-ZLTF,25,Male,Sales,Sales Executive,2,55700,0,No,Travel_Rarely,Single,High School,0,26,2,4,3,0,32,No
+5073-QNJS,25,Male,Research & Development,Laboratory Technician,1,38084,5,No,Travel_Rarely,Single,Master,2,2,3,4,1,3,6,No
+8454-YVOT,34,Female,Operations,Coordinator,1,37428,6,No,Travel_Rarely,Married,High School,2,3,3,3,3,3,25,No
+6910-WVWV,37,Female,Research & Development,Research Scientist,2,45906,9,Yes,Travel_Rarely,Married,Bachelor,4,3,1,3,2,0,17,No
+8295-PPAO,33,Male,Sales,Sales Representative,2,61549,7,No,Travel_Frequently,Single,Bachelor,0,2,3,3,3,0,23,No
+8993-HWBQ,38,Female,Research & Development,Research Scientist,2,53699,12,No,Travel_Rarely,Married,Bachelor,0,14,3,3,3,1,43,No
+8675-EJXW,30,Female,Research & Development,Research Scientist,3,68451,10,No,Travel_Frequently,Married,Bachelor,0,20,4,2,2,3,29,Yes
+1297-LILV,35,Male,Research & Development,Manager,5,163172,11,Yes,Travel_Rarely,Married,Bachelor,4,7,1,3,3,3,13,No
+8173-ZOYD,33,Male,Human Resources,Manager,5,154758,13,No,Non-Travel,Divorced,High School,2,2,3,1,3,2,27,No
+3257-DGON,35,Male,Operations,Coordinator,2,56607,10,No,Travel_Frequently,Married,Master,3,28,2,2,2,3,35,No
+1487-OEYA,32,Male,Sales,Sales Executive,2,41352,9,No,Travel_Frequently,Single,Master,2,2,3,3,2,3,8,No
+5986-XXKL,27,Male,Research & Development,Laboratory Technician,1,39037,2,No,Travel_Frequently,Divorced,Master,3,19,1,2,3,2,22,No
+5651-GCQR,38,Female,Research & Development,Research Scientist,2,58309,14,No,Travel_Rarely,Single,Master,2,11,1,3,4,1,36,No
+1085-OKHZ,34,Female,Operations,Operations Analyst,2,54794,9,No,Travel_Rarely,Married,Bachelor,3,4,1,3,4,0,26,No
+8802-GOCL,32,Female,Sales,Sales Executive,4,118486,6,No,Non-Travel,Single,PhD,5,15,3,1,3,2,27,No
+2934-WGOP,33,Male,Research & Development,Laboratory Technician,2,48131,6,No,Travel_Rarely,Married,Bachelor,2,14,1,3,2,1,31,No
+3999-XPAD,27,Male,Sales,Sales Representative,1,38939,1,No,Travel_Frequently,Single,Master,1,2,2,4,2,0,25,No
+7711-MHMK,33,Female,Sales,Manager,4,129184,5,No,Travel_Frequently,Single,High School,4,24,3,1,3,0,27,No
+2970-VRFA,41,Male,Research & Development,Laboratory Technician,2,50812,11,No,Travel_Rarely,Married,High School,5,9,4,3,2,1,26,No
+2468-EJNV,43,Male,Research & Development,Research Director,5,159944,16,No,Travel_Rarely,Divorced,Master,3,24,2,3,3,3,31,No
+7669-CPAN,39,Female,Sales,Manager,3,78524,7,No,Travel_Rarely,Married,High School,1,19,2,4,3,1,52,No
+7942-ROBA,50,Female,Operations,Manager,5,2075060,20,No,Travel_Frequently,Married,Bachelor,0,7,1,3,,2,18,No
+3288-XRIN,40,Female,Research & Development,Research Scientist,3,87554,14,Yes,Travel_Frequently,Married,Bachelor,0,3,1,4,3,0,45,Yes
+1156-VFNR,29,Female,Operations,Manager,4,90228,8,No,Travel_Frequently,Single,Bachelor,3,5,1,3,3,1,35,No
+8283-AHXA,41,Female,Operations,Operations Analyst,3,66182,11,No,Non-Travel,Married,Bachelor,0,11,4,3,1,0,21,No
+9197-PFRG,30,Male,Sales,Sales Executive,4,97175,8,No,Non-Travel,Divorced,Master,3,10,4,3,3,0,12,Yes
+7997-UVUB,32,Male,Operations,Coordinator,2,56698,6,No,Travel_Rarely,Married,Bachelor,3,18,1,3,1,0,22,No
+7943-CHGF,39,Female,Research & Development,Laboratory Technician,1,41091,6,No,Travel_Rarely,Married,PhD,4,2,2,1,3,2,17,No
+3045-CBBM,33,Female,Research & Development,Manager,3,80597,8,No,Travel_Rarely,Married,High School,2,2,2,4,3,2,32,No
+8428-MOZN,30,Female,Operations,Operations Analyst,3,82939,4,Yes,Travel_Rarely,Single,Bachelor,3,9,3,2,3,2,16,Yes
+1722-BEJS,37,Female,Sales,Manager,4,110225,7,No,Travel_Rarely,Married,Bachelor,1,22,4,4,2,2,27,No
+4282-UGZC,30,Male,Research & Development,Research Director,5,226254,9,No,Travel_Rarely,Married,Master,3,13,2,2,3,0,23,No
+6431-ZXMG,38,Male,Research & Development,Manager,3,71501,7,Yes,Travel_Rarely,Single,High School,3,14,4,3,2,3,29,No
+3925-GAFI,37,Female,Human Resources,Recruiter,1,33562,10,Yes,Travel_Frequently,Single,PhD,7,12,4,1,2,5,41,Yes
+7196-WLKT,28,Male,Sales,Sales Executive,2,44999,7,Yes,Travel_Frequently,Married,High School,1,3,3,3,3,3,15,No
+3743-QMYU,38,Female,Operations,Operations Analyst,3,93363,13,No,Travel_Rarely,Single,Master,4,30,2,2,2,2,12,Yes
+7129-IRCE,34,Male,Operations,Coordinator,2,49925,7,No,Travel_Rarely,Single,Bachelor,2,5,1,4,2,0,25,No
+9956-UCZI,30,Female,Human Resources,Recruiter,1,31500,9,No,Travel_Frequently,Divorced,Bachelor,5,25,3,3,2,4,23,No
+7616-MSYU,32,Male,Research & Development,Research Director,4,104828,11,No,Travel_Rarely,Married,Master,1,27,2,4,2,2,34,No
+1493-LESE,30,Male,Research & Development,Research Director,5,236007,5,No,Travel_Frequently,Single,Bachelor,4,1,1,4,2,4,11,No
+7404-MGMC,30,Male,Sales,Sales Representative,1, ,1,No,Travel_Rarely,Single,Bachelor,1,18,2,2,2,0,47,No
+8449-BLQA,40,Male,Research & Development,Manager,4,141506,16,No,Non-Travel,Married,Master,4,1,1,3,2,3,28,No
+4304-AEOC,29,Female,Operations,Operations Analyst,2,52675,0,No,Travel_Rarely,Divorced,Bachelor,1,10,3,4,2,0,12,No
+8079-OMVF,36,Male,Sales,Sales Representative,1,32086,12,No,Travel_Frequently,Single,Bachelor,5,11,4,1,1,5,23,No
+5141-GQBO,32,Male,Research & Development,Research Director,5,147163,7,Yes,Non-Travel,Married,Master,1,22,2,4,2,3,28,No
+3643-FATD,40,Male,Research & Development,Laboratory Technician,2,51682,11,Yes,Travel_Frequently,Divorced,Bachelor,5,16,3,3,3,2,37,No
+1076-BYMY,35,Female,Research & Development,Laboratory Technician,1,39487,6,No,Travel_Rarely,Divorced,High School,3,5,1,3,3,2,5,No
+4105-TGRM,38,Female,Human Resources,Recruiter,1,29294,7,Yes,Travel_Rarely,Single,Bachelor,7,17,2,3,3,2,41,No
+3809-IDTK,33,Male,Human Resources,HR Executive,2,58734,4,No,Travel_Rarely,Single,Bachelor,1,8,3,4,2,3,15,No
+3032-JHXN,38,Female,Operations,Operations Analyst,2,56290,10,Yes,Travel_Frequently,Divorced,Bachelor,4,18,3,1,3,4,3,No
+4752-XKKH,33,Female,Research & Development,Laboratory Technician,1,36713,7,Yes,Travel_Frequently,Married,Bachelor,7,38,4,1,2,3,34,Yes
+4348-HQCN,33,Female,Operations,Coordinator,1,34276,8,No,Travel_Rarely,Single,High School,1,15,2,3,3,3,23,No
+1324-YMNC,28,Female,Operations,Manager,5,182819,7,No,Travel_Rarely,Single,Bachelor,4,19,1,4,3,3,47,No
+7628-NMXL,34,Female,Research & Development,Research Scientist,2,54541,7,Yes,Travel_Rarely,Married,Master,0,11,3,3,3,1,40,No
+1565-LUWV,35,Female,Research & Development,Research Director,4, ,9,No,Non-Travel,Married,Master,1,20,3,4,3,1,16,No
+7929-FNIW,35,Female,Research & Development,Manager,5,269405,8,No,Travel_Rarely,Single,Master,2,18,3,3,1,0,29,Yes
+7845-QNUJ,37,Female,Operations,Coordinator,2,42425,8,No,Travel_Rarely,Married,Master,3,21,4,2,4,0,54,No
+3721-CJCM,24,Male,Research & Development,Laboratory Technician,1,28855,3,No,Travel_Rarely,Single,PhD,2,12,3,4,3,1,34,No
+8036-KLVK,30,Female,Human Resources,Manager,4,116250,8,Yes,Travel_Rarely,Single,Master,3,20,4,2,3,4,34,No
+7036-OTVV,38,Male,Operations,Operations Analyst,2,53943,7,No,Non-Travel,Single,Master,0,13,3,2,4,1,35,No
+2645-XMJT,38,Female,Research & Development,Laboratory Technician,1,35682,10,No,Travel_Rarely,Married,High School,6,12,3,3,1,1,30,No
+1478-FKMY,36,Female,Research & Development,Research Director,5,228697,9,No,Travel_Frequently,Married,Bachelor,3,10,2,4,3,0,19,No
+8159-ZHHI,28,Male,Research & Development,Laboratory Technician,1,37461,3,Yes,Travel_Rarely,Married,Master,7,7,2,2,3,3,18,No
+3069-QVTS,36,Female,Research & Development,Research Scientist,3,86486,14,Yes,Travel_Rarely,Single,Master,4,14,3,3,2,3,31,No
+4534-PJWM,29,Male,Research & Development,Manager,3,87272,9,Yes,Non-Travel,Married,Bachelor,0,25,4,4,3,2,20,No
+8756-LYMM,35,Female,Research & Development,Research Director,5,158326,9,No,Travel_Rarely,Single,Master,1,13,1,3,2,1,27,No
+1149-LXSD,34,Male,Sales,Manager,3,60084,1,No,Travel_Rarely,Divorced,High School,1,7,1,3,2,0,33,Yes
+7498-PJWT,25,Male,Human Resources,HR Executive,3,75156,0,No,Travel_Rarely,Single,Bachelor,3,15,3,4,2,0,0,No
+2549-ZSFM,31,Female,Sales,Sales Executive,3,89902,8,No,Travel_Rarely,Single,Bachelor,6,14,1,4,3,1,8,No
+3033-YYGV,34,Male,Operations,Coordinator,1,36051,6,No,Travel_Rarely,Married,Master,4,17,4,2,4,2,17,Yes
+9510-ZJVR,36,Male,Sales,Sales Executive,4,124763,7,No,Travel_Frequently,Married,High School,2,16,1,3,3,4,15,No
+7914-CRII,32,Female,Research & Development,Manager,4,102246,12,Yes,Travel_Frequently,Married,Bachelor,2,1,3,3,2,0,27,No
+7208-ATHC,38,Female,Research & Development,Research Scientist,3,68110,13,No,Travel_Rarely,Married,Bachelor,4,9,4,2,3,1,26,No
+9021-DQLW,27,Female,Sales,Sales Representative,2,48570,2,No,Travel_Frequently,Divorced,Bachelor,4,4,1,1,3,2,25,Yes
+5380-BXUL,30,Female,Sales,Sales Representative,2,53091,6,Yes,Travel_Rarely,Divorced,Master,2,6,4,2,2,5,44,Yes
+2302-CXHC,32,Other,Research & Development,Laboratory Technician,2,49328,5,No,Travel_Frequently,Married,Bachelor,5,3,2,3,4,0,22,No
+6653-HXVQ,33,Male,Sales,Sales Representative,2,46750,12,Yes,Travel_Frequently,Single,PhD,1,6,1,4,2,4,30,No
+2931-JJPJ,40,Male,Research & Development,Laboratory Technician,2,60493,10,Yes,Travel_Rarely,Single,Bachelor,1,7,2,1,4,1,26,Yes
+9061-GCQQ,42,Other,Operations,Operations Analyst,3,71849,14,No,Non-Travel,Single,Bachelor,5,7,1,3,1,2,11,No
+4251-DGJB,34,Female,Research & Development,Research Scientist,3,85919,7,Yes,Travel_Rarely,Single,Master,1,26,4,3,4,4,29,Yes
+2767-ZAEE,37,Female,Research & Development,Laboratory Technician,1,28112,12,No,Travel_Rarely,Married,Bachelor,4,11,2,1,2,0,14,No
+8031-GPWZ,37,Male,Operations,Manager,5,167255,10,Yes,Travel_Rarely,Married,Bachelor,4,13,4,2,3,0,12,No
+7980-PBQN,28,Male,Sales,Sales Representative,2,62080,1,Yes,Travel_Rarely,Single,Bachelor,1,10,2,2,3,0,38,Yes
+2827-DVAV,37,Male,Sales,Manager,4,136801,15,Yes,Travel_Rarely,Single,High School,0,3,1,4,4,0,25,No
+2616-CRTK,28,Male,Research & Development,Research Scientist,2,55655,5,No,Travel_Frequently,Divorced,Bachelor,4,4,1,2,3,3,35,No
+9255-ZAFT,41,Male,Research & Development,Manager,4,141331,11,No,Travel_Frequently,Divorced,PhD,3,3,3,2,2,0,25,No
+1145-ZQOQ,35,Male,Sales,Sales Executive,3,66285,10,No,Travel_Rarely,Single,PhD,4,24,1,4,4,2,40,No
+2903-AULU,35,Male,Sales,Sales Executive,2,59763,4,No,Non-Travel,Single,High School,2,5,2,1,3,3,41,No
+7258-UIUU,31,Female,Sales,Sales Representative,2,58826,7,Yes,Travel_Rarely,Single,Bachelor,1,17,2,4,2,0,26,No
+3955-UJAJ,31,Female,Research & Development,Laboratory Technician,2,50011,5,No,Travel_Rarely,Single,High School,4,12,2,1,1,3,36,Yes
+2369-IEUT,23,Male,Research & Development,Manager,3,63152,2,No,Non-Travel,Single,Bachelor,2,12,2,3,1,1,37,Yes
+9923-JDQN,36,Male,Research & Development,Manager,3,92103,12,No,Travel_Frequently,Single,Master,4,12,4,2,1,3,16,No
+2389-BTEF,31,Female,Sales,Sales Executive,2,57986,6,No,Travel_Rarely,Divorced,Master,1,17,1,1,4,1,4,Yes
+3401-KEMO,32,Male,Operations,Manager,4,98416,8,No,Travel_Rarely,Single,Bachelor,0,15,3,3,,3,47,No
+9144-RRPR,23,Male,Sales,Sales Representative,1,38476,2,No,Travel_Rarely,Married,PhD,1,1,4,1,2,0,11,No
+3283-JOER,37,Male,Human Resources,Manager,3,87094,11,Yes,Travel_Frequently,Single,Bachelor,5,19,3,3,2,1,26,Yes
+1204-SNEY,32,Male,Research & Development,Research Director,5,147523,5,Yes,Travel_Rarely,Single,Bachelor,4,17,2,4,2,0,32,No
+5227-SQJW,40,Female,Research & Development,Manager,4,103254,9,No,Travel_Rarely,Married,Master,5,1,3,2,3,2,25,No
+7950-GIDD,37,Male,Research & Development,Research Director,5,223596,14,No,Travel_Rarely,Single,Bachelor,2,9,3,3,3,1,55,Yes
+6154-CJAL,42,Female,Operations,Manager,5,247907,16,Yes,Travel_Rarely,Single,High School,4,22,2,3,4,0,20,No
+2528-WHGZ,37,Female,Sales,Sales Representative,1,35326,10,No,Travel_Rarely,Married,Bachelor,2,14,3,3,2,4,21,No
+2228-ESUP,26,Male,Research & Development,Laboratory Technician,2,42071,4,No,Non-Travel,Married,Bachelor,4,15,3,2,3,1,21,No
+3301-DSPB,42,Male,Research & Development,Research Scientist,3,89259,13,No,Travel_Rarely,Single,Bachelor,4,22,3,3,3,3,9,No
+1130-EDJM,39,Male,Research & Development,Research Scientist,2,50307,14,No,Travel_Frequently,Married,Bachelor,5,10,2,2,1,1,13,Yes
+8802-DIOB,32,Male,Sales,Manager,3,72071,6,No,Travel_Rarely,Married,Bachelor,3,27,3,2,3,4,0,Yes
+2134-IMCJ,29,Male,Operations,Operations Analyst,3,61420,7,No,Travel_Rarely,Single,Bachelor,0,17,3,2,3,5,11,No
+1162-RZTG,42,Female,Research & Development,Research Director,4,141044,5,No,Travel_Rarely,Married,High School,1,30,2,3,1,5,43,No
+3059-UOUS,31,Female,Research & Development,Laboratory Technician,1,32873,8,No,Non-Travel,Single,High School,7,14,3,4,3,4,14,No
+6770-RNQY,31,Female,Research & Development,Manager,4,115473,8,No,Travel_Frequently,Married,Bachelor,1,28,4,4,1,0,11,No
+7738-DPXY,35,Male,Sales,Sales Executive,4,123018,11,Yes,Travel_Rarely,Married,Bachelor,7,29,4,2,4,2,16,Yes
+7138-ZHQJ,34,Female,Research & Development,Research Director,5,266026,14,No,Travel_Rarely,Married,Bachelor,3,17,2,4,4,1,7,No
+7412-GTUM,35,Male,Operations,Manager,5,196437,15,No,Travel_Rarely,Married,Master,5,20,2,3,4,4,26,No
+2527-CANA,25,Male,Sales,Sales Executive,2,40556,4,No,Non-Travel,Single,Master,2,8,2,4,3,4,15,No
+7194-YIVB,47,Male,Research & Development,Manager,5,280600,12,Yes,Travel_Rarely,Married,Bachelor,5,1,2,1,3,1,10,No
+4445-VNMK,34,Female,Sales,Sales Executive,2,55480,7,Yes,Non-Travel,Divorced,Bachelor,5,7,3,4,2,3,20,Yes
+1377-QQYE,38,Female,Research & Development,Research Scientist,2,44496,7,Yes,Travel_Rarely,Married,Master,0,15,2,4,4,3,22,No
+5605-MDSZ,35,Female,Operations,Coordinator,1,38459,9,No,Travel_Frequently,Single,Bachelor,1,3,1,2,1,3,34,Yes
+7714-JTUQ,29,Female,Research & Development,Laboratory Technician,1,31013,2,No,Travel_Rarely,Married,High School,2,6,3,2,2,2,31,Yes
+4562-DRIW,47,Other,Sales,Manager,5,184490,18,No,Travel_Rarely,Single,Bachelor,4,8,1,2,2,0,25,No
+5670-AUZS,50,Male,Human Resources,Manager,4,125981,16,No,Travel_Rarely,Married,Master,2,19,2,1,3,3,18,No
+8447-PUDL,31,Male,Human Resources,Recruiter,1,37626,6,No,Travel_Rarely,Married,Master,4,34,4,4,2,3,1,No
+2815-BJCI,40,Male,Research & Development,Research Director,5,157680,13,No,Travel_Frequently,Divorced,PhD,1,14,3,3,3,4,32,No
+4700-CIYJ,27,Male,Sales,Sales Executive,2,63834,4,Yes,Travel_Rarely,Married,Master,3,17,3,3,4,2,27,No
+6108-WOUE,41,Male,Operations,Coordinator,1,35188,9,No,Travel_Rarely,Married,Bachelor,5,3,1,4,3,1,24,No
+1468-PVQO,37,Female,Research & Development,Laboratory Technician,1,32672,4,No,Travel_Rarely,Married,Bachelor,4,14,1,2,3,0,29,No
+2788-VBUH,31,Male,Human Resources,Recruiter,1,31856,3,No,Travel_Frequently,Married,Bachelor,4,1,3,2,2,3,10,No
+1050-DFQW,36,Male,Sales,Manager,5,276621,11,Yes,Travel_Rarely,Married,Bachelor,3,12,3,4,3,3,27,No
+1016-PHPD,31,Other,Research & Development,Laboratory Technician,2,42066,3,No,Travel_Frequently,Married,Master,2,22,2,1,2,2,16,No
+8935-DIVQ,30,Male,Operations,Coordinator,2,45376,10,No,Non-Travel,Married,Master,5,24,4,4,3,3,17,No
+8360-QFIV,35,Female,Research & Development,Research Scientist,3,83968,7,No,Travel_Rarely,Single,Bachelor,2,16,1,4,2,4,16,No
+3664-JPJC,34,Female,Operations,Coordinator,1,28071,7,No,Travel_Frequently,Married,High School,4,14,4,3,4,3,8,No
+3337-XGNS,30,Male,Human Resources,Recruiter,1,33916,6,No,Travel_Rarely,Married,Bachelor,0,7,2,3,3,0,24,No
+5932-JCJS,33,Male,Human Resources,HR Executive,2,49722,2,No,Non-Travel,Single,Bachelor,3,4,1,3,4,0,28,No
+3303-TJZH,29,Male,Sales,Sales Executive,4,116271,8,No,Travel_Rarely,Single,Master,3,13,4,3,2,5,30,No
+6428-BDXS,31,Female,Sales,Manager,3,63047,7,No,Travel_Frequently,Married,Bachelor,0,27,3,2,1,0,14,Yes
+2983-QDHG,33,Male,Research & Development,Laboratory Technician,2,45811,12,Yes,Non-Travel,Married,Bachelor,2,8,1,1,2,4,22,No
+9956-GPPJ,30,Male,Research & Development,Laboratory Technician,2,50207,5,No,Travel_Rarely,Married,High School,5,10,3,3,2,0,20,No
+6811-EOXO,34,Female,Research & Development,Manager,4,125804,10,No,Travel_Rarely,Married,Master,0,16,1,3,3,6,26,No
+8925-MPTV,39,Male,Research & Development,Research Director,5,226447,13,No,Travel_Rarely,Divorced,High School,2,28,3,3,4,4,39,No
+4876-DFXM,40,Male,Operations,Operations Analyst,2,49714,8,No,Travel_Frequently,Married,Bachelor,1,14,3,3,2,3,4,No
+3655-NQZZ,39,Female,Research & Development,Research Scientist,2, ,9,No,Travel_Rarely,Married,Master,1,5,4,3,3,3,11,No
+3258-ZCON,44,Female,Sales,Manager,5,172280,14,No,Travel_Rarely,Married,PhD,2,26,1,4,4,3,36,No
+9192-JMTB,31,Female,Sales,Manager,5,194819,3,Yes,Travel_Rarely,Single,High School,3,10,3,4,2,1,0,Yes
+1579-LCNT,34,Female,Operations,Manager,5,217904,11,Yes,Travel_Rarely,Married,Master,3,33,1,3,2,1,13,No
+1296-RPBM,28,Male,Operations,Operations Analyst,3, ,7,No,Travel_Rarely,Married,Master,3,13,2,3,3,3,23,No
+1750-ZAXH,27,Female,Operations,Coordinator,1,40466,6,No,Travel_Rarely,Married,Master,7,22,2,3,3,4,41,No
+5959-LYRJ,30,Female,Operations,Coordinator,2,49038,5,No,Travel_Rarely,Married,Master,4,4,3,1,3,3,21,No
+1587-HWOU,31,Female,Operations,Manager,3,92150,8,Yes,Travel_Rarely,Single,Bachelor,2,14,2,2,2,4,32,No
+6698-ATYK,38,Female,Human Resources,Manager,5,261204,11,No,Non-Travel,Single,Master,0,32,2,4,3,2,14,No
+9501-IFMO,33,Male,Operations,Manager,3,94956,7,No,Travel_Rarely,Single,High School,2,19,3,3,1,1,16,No
+3929-OOAO,30,Male,Research & Development,Laboratory Technician,2,63081,0,Yes,Travel_Rarely,Married,High School,3,13,4,1,3,0,12,Yes
+1812-HDUB,32,Male,Research & Development,Research Scientist,3,87816,8,Yes,Travel_Rarely,Single,Master,2,1,2,1,2,1,13,Yes
+7084-VNCU,33,Male,Sales,Sales Representative,1,37128,3,No,Non-Travel,Single,Bachelor,4,30,1,3,3,1,11,No
+9326-ZSWL,29,Female,Human Resources,HR Executive,2,61014,5,No,Non-Travel,Single,PhD,2,1,1,4,3,0,8,No
+6192-IGSJ,32,Male,Human Resources,Recruiter,2,49790,7,No,Travel_Rarely,Married,Bachelor,2,5,2,3,2,5,33,No
+3052-RHYN,37,Female,Sales,Sales Executive,4,118314,12,No,Travel_Rarely,Single,Master,3,11,1,2,3,3,40,Yes
+1558-NAWF,30,Female,Human Resources,Recruiter,2,57890,9,Yes,Non-Travel,Divorced,Bachelor,4,15,3,2,2,0,22,No
+8368-XNJY,27,Male,Sales,Sales Representative,1,31337,1,Yes,Travel_Rarely,Single,Bachelor,4,25,2,3,2,0,18,Yes
+9604-SQNJ,33,Male,Research & Development,Research Scientist,2,56082,8,No,Travel_Rarely,Divorced,Bachelor,1,16,3,2,2,6,31,No
+5250-TYDH,28,Female,Sales,Sales Representative,1,28556,4,No,Travel_Rarely,Married,Bachelor,1,17,4,2,2,4,31,No
+2965-ONPI,33,Female,Research & Development,Laboratory Technician,2,57453,7,No,Travel_Rarely,Single,Bachelor,3,1,3,2,,2,20,No
+9540-KGRV,37,Male,Operations,Operations Analyst,2,44305,11,No,Travel_Rarely,Married,Bachelor,2,9,3,3,2,1,9,No
+3918-BNWI,28,Male,Sales,Sales Executive,2,48466,4,Yes,Travel_Rarely,Single,Master,1,6,1,1,4,1,33,No
+5706-NOKH,32,Female,Sales,Sales Representative,2,42817,5,No,Non-Travel,Divorced,Bachelor,4,13,2,4,2,3,12,No
+7737-MZON,31,Male,Research & Development,Manager,4, ,7,Yes,Non-Travel,Single,Master,2,24,1,3,4,2,19,Yes
+7212-CYWK,38,Male,Human Resources,Manager,5,277930,11,No,Travel_Rarely,Single,Bachelor,1,19,3,2,1,4,33,No
+9216-MZPB,23,Female,Research & Development,Research Scientist,2,57886,3,No,Travel_Rarely,Single,Master,3,21,3,3,1,3,29,No
+9875-TEDX,31,Male,Sales,Sales Executive,4,109755,5,No,Travel_Rarely,Divorced,Bachelor,1,15,2,2,2,3,18,No
+9143-XMLY,27,Male,Sales,Sales Representative,1,36062,5,Yes,Travel_Rarely,Married,Bachelor,0,6,4,3,1,2,19,No
+8758-QXSY,35,Female,Research & Development,Manager,4,137608,13,No,Non-Travel,Married,Bachelor,0,13,4,2,3,2,7,No
+2334-DNWC,31,Male,Research & Development,Manager,3,62206,6,No,Travel_Rarely,Single,Bachelor,7,19,1,1,4,3,13,No
+5441-QKTL,27,Female,Sales,Sales Representative,2, ,6,Yes,Travel_Rarely,Divorced,PhD,3,8,3,4,1,0,16,Yes
+1091-JWGG,40,Male,Sales,Sales Executive,3,81545,12,No,Travel_Rarely,Married,Bachelor,2,20,3,2,3,1,15,No
+9864-UVGC,37,Male,Sales,Sales Representative,1,36222,8,No,Travel_Rarely,Single,Bachelor,4,1,3,3,2,4,30,Yes
+3400-EFPA,38,Female,Research & Development,Manager,3,69195,12,No,Travel_Rarely,Married,Master,4,1,2,1,3,0,40,No
+3721-UIWE,35,Male,Operations,Operations Analyst,3,85413,6,Yes,Non-Travel,Divorced,Master,0,18,4,4,2,5,2,No
+4208-OLQG,41,Female,Research & Development,Research Scientist,2,46007,13,No,Travel_Frequently,Married,PhD,2,12,3,1,3,2,26,No
+8446-PFPX,35,Male,Operations,Manager,3,85239,8,No,Travel_Rarely,Married,Master,2,10,1,3,4,1,28,Yes
+6185-WFSX,35,Female,Human Resources,HR Executive,3,89615,4,Yes,Travel_Rarely,Married,High School,3,9,3,4,4,3,11,No
+6745-DKOS,43,Female,Operations,Coordinator,2,46985,11,No,Travel_Rarely,Married,High School,0,17,4,2,3,3,44,No
+3174-JBMW,27,Male,Research & Development,Laboratory Technician,2,64006,1,Yes,Travel_Rarely,Married,Bachelor,4,14,4,3,2,0,8,No
+7318-ERSG,37,Male,Human Resources,HR Executive,3,90884,13,Yes,Travel_Frequently,Married,Bachelor,5,21,2,1,3,2,14,No
+1554-KWDU,33,Female,Research & Development,Manager,3,91787,5,No,Travel_Rarely,Married,High School,2,1,2,2,4,2,26,No
+7114-TKPV,24,Female,Research & Development,Laboratory Technician,1,38837,0,No,Travel_Rarely,Married,Bachelor,7,1,4,2,4,0,22,No
+1881-CJZY,31,Male,Research & Development,Research Scientist,3,71913,8,Yes,Travel_Rarely,Married,High School,6,5,2,3,2,4,1,No
+7456-WGPV,34,Male,Research & Development,Research Scientist,2,42938,5,No,Non-Travel,Single,Master,2,14,3,3,3,4,25,No
+7047-LKQA,35,Male,Sales,Manager,3,74110,7,No,Travel_Frequently,Married,Bachelor,4,13,4,2,2,2,19,No
+2743-OZCL,29,Female,Sales,Sales Representative,2,48448,6,No,Travel_Rarely,Divorced,Bachelor,2,19,3,3,3,4,11,No
+6489-RLDZ,34,Male,Research & Development,Research Scientist,3,87547,9,Yes,Travel_Rarely,Single,Master,3,9,4,3,1,6,23,No
+7050-INKV,37,Male,Research & Development,Manager,5,188943,14,Yes,Travel_Rarely,Single,Bachelor,4,22,1,1,3,3,31,No
+4999-XQSO,43,Male,Research & Development,Research Scientist,2,48402,13,No,Travel_Rarely,Divorced,Master,0,34,2,3,4,0,26,No
+8101-DZGS,29,Male,Research & Development,Research Scientist,2,63004,6,Yes,Travel_Frequently,Married,Bachelor,1,15,2,1,2,1,26,Yes
+8576-TZUK,34,Female,Research & Development,Laboratory Technician,2,50134,8,No,Travel_Rarely,Single,Bachelor,0,8,4,1,4,2,31,No
+9720-WFVM,23,Male,Research & Development,Laboratory Technician,1,41788,2,No,Travel_Rarely,Married,Master,2,8,2,2,4,2,54,No
+9040-HMRE,37,Male,Research & Development,Manager,3,67193,10,Yes,Travel_Frequently,Single,Bachelor,2,12,3,2,2,4,10,Yes
+6206-QRRM,42,Female,Research & Development,Research Scientist,3,75714,16,Yes,Travel_Frequently,Single,Master,5,19,2,2,2,5,30,No
+9247-CTSX,37,Male,Research & Development,Laboratory Technician,1,28318,8,No,Travel_Frequently,Married,Bachelor,0,21,3,2,3,0,15,No
+4273-KEJC,28,Female,Operations,Coordinator,2,43891,8,No,Travel_Frequently,Single,Master,4,8,3,1,3,2,17,No
+8703-MCZN,41,Female,Human Resources,Manager,5,143321,15,No,Travel_Frequently,Married,Bachelor,0,13,3,3,3,1,11,No
+3032-DEIY,28,Male,Operations,Manager,3,66994,5,No,Travel_Rarely,Married,Master,2,1,3,2,3,1,16,No
+5510-TBYE,36,Male,Research & Development,Research Scientist,2,557480,10,No,Travel_Rarely,Single,Master,1,14,3,4,2,2,16,No
+4467-SJES,35,Female,Research & Development,Research Scientist,3,79724,9,No,Travel_Rarely,Married,PhD,4,5,3,2,3,2,30,No
+3459-ITYX,30,Male,Operations,Operations Analyst,3,85611,4,No,Travel_Frequently,Divorced,Master,2,24,4,3,2,2,25,No
+9810-CZBO,36,Male,Sales,Sales Representative,2,45023,5,No,Travel_Rarely,Divorced,Bachelor,2,1,4,4,1,1,19,No
+8819-ODRZ,37,Female,Research & Development,Manager,3,81190,9,Yes,Travel_Rarely,Single,Bachelor,3,26,3,2,3,3,38,No
+8475-AIYN,32,Female,Sales,Sales Executive,2,45812,10,No,Travel_Rarely,Single,Bachelor,5,22,2,1,4,5,8,No
+8078-VJDO,36,Male,Research & Development,Research Director,4,109988,10,No,Travel_Rarely,Single,PhD,4,8,2,2,2,2,13,Yes
+3574-KQPU,40,Male,Sales,Sales Executive,4,114255,18,Yes,Travel_Rarely,Married,Master,1,16,2,3,2,3,33,No
+8485-YIAW,37,Female,Research & Development,Research Director,5,185596,10,No,Travel_Rarely,Married,Bachelor,6,17,2,3,3,1,28,No
+1753-YVMW,36,Male,Human Resources,Manager,3,84933,13,Yes,Travel_Rarely,Divorced,High School,2,4,3,2,2,3,28,Yes
+2441-OHKS,34,Female,Sales,Sales Executive,4,92896,7,No,Travel_Frequently,Married,Master,3,1,2,3,3,5,30,No
+5243-ITXA,39,Male,Research & Development,Research Director,5,267818,13,No,Travel_Rarely,Married,High School,4,1,3,3,3,3,20,No
+2840-RFZQ,22,Female,Operations,Coordinator,2,51460,0,Yes,Travel_Rarely,Divorced,Master,0,24,2,3,3,0,30,No
+8084-AMSJ,39,Female,Research & Development,Manager,3,79622,8,No,Travel_Rarely,Single,Bachelor,7,3,3,3,2,5,28,Yes
+9739-TBYE,40,Male,Sales,Manager,4,99757,15,No,Travel_Rarely,Divorced,Master,1,28,1,4,1,1,2,No
+4417-MBOO,34,Female,Research & Development,Laboratory Technician,2,52723,6,No,Travel_Rarely,Married,PhD,0,35,2,2,1,2,8,No
+8486-AAMZ,34,Male,Sales,Manager,3,89369,3,No,Non-Travel,Married,Master,0,1,2,3,2,2,27,No
+5079-FSAE,33,Female,Sales,Sales Representative,2, ,6,No,Travel_Rarely,Married,Bachelor,6,9,4,2,4,0,28,No
+6014-MULI,33,Male,Sales,Sales Representative,1,42422,2,Yes,Travel_Rarely,Single,Bachelor,3,31,1,4,1,2,24,Yes
+7800-ROET,33,Female,Operations,Coordinator,2,48043,8,No,Travel_Frequently,Married,Master,3,18,1,4,2,4,27,No
+2724-HHIF,29,Female,Operations,Coordinator,2,58986,5,Yes,Travel_Rarely,Single,Bachelor,0,31,2,1,2,0,28,Yes
+3342-UBZH,29,Male,Research & Development,Research Scientist,3,79356,9,No,Travel_Rarely,Single,Bachelor,2,27,4,2,4,0,21,No
+9993-OVDV,44,Male,Operations,Manager,4,100972,13,Yes,Travel_Rarely,Married,Bachelor,0,17,2,4,1,0,15,No
+9269-FMQG,40,Female,Research & Development,Research Director,4,128528,15,No,Travel_Rarely,Single,Bachelor,4,12,1,3,3,1,27,No
+3491-RTNG,36,Female,Research & Development,Manager,4,126564,7,Yes,Non-Travel,Married,Bachelor,2,4,3,4,1,6,47,No
+3355-PFYZ,29,Male,Human Resources,Manager,4,153995,5,Yes,Non-Travel,Married,Master,2,1,1,2,3,3,22,Yes
+6098-QDYU,32,Other,Sales,Sales Representative,2,41549,6,No,Non-Travel,Married,Bachelor,0,1,1,3,3,2,39,No
+8983-YJHQ,40,Female,Research & Development,Manager,5,209234,9,No,Travel_Rarely,Married,High School,4,1,4,3,2,6,17,No
+1211-DWZP,29,Male,Research & Development,Research Scientist,3,78745,7,No,Travel_Rarely,Single,PhD,0,2,3,4,3,3,12,No
+4909-LSVW,30,Female,Human Resources,HR Executive,3,75047,7,No,Travel_Rarely,Married,Master,0,20,2,2,3,0,17,No
+1464-XOIL,36,Female,Operations,Coordinator,1,36887,4,No,Travel_Rarely,Single,Master,6,11,3,2,3,1,2,Yes
+6763-TRXZ,37,Male,Operations,Coordinator,2,52976,10,Yes,Travel_Rarely,Married,Master,4,1,3,4,2,1,34,No
+5853-YRRF,45,Male,Research & Development,Research Director,4,155333,14,Yes,Travel_Rarely,Married,High School,1,20,4,3,3,4,6,No
+6305-HOBH,35,Female,Sales,Sales Executive,3,90380,9,No,Travel_Frequently,Married,Bachelor,4,4,2,3,4,1,25,No
+7547-USMX,36,Female,Research & Development,Manager,4,1554580,11,No,Travel_Rarely,Divorced,High School,6,19,3,1,4,0,21,No
+9314-WPRK,25,Male,Research & Development,Manager,3,94448,3,No,Travel_Rarely,Married,Bachelor,0,21,1,3,3,0,32,No
+3422-CVLC,36,Male,Human Resources,Recruiter,2,55493,12,No,Non-Travel,Married,Bachelor,0,8,3,4,4,2,12,No
+9841-VSKA,27,Other,Human Resources,Recruiter,2,51066,4,Yes,Travel_Rarely,Divorced,Master,3,10,4,3,2,2,32,No
+7347-ZNMW,40,Female,Sales,Manager,3,79548,11,Yes,Travel_Rarely,Married,PhD,0,4,3,1,3,1,39,No
+1969-VLDF,42,Male,Research & Development,Manager,3,78844,8,No,Non-Travel,Married,Bachelor,3,20,4,4,3,3,0,No
+3908-QEOA,29,Other,Sales,Manager,3,64675,9,No,Non-Travel,Single,Bachelor,4,31,4,3,2,2,8,No
+2906-VRCK,34,Male,Research & Development,Laboratory Technician,2,60265,10,No,Non-Travel,Single,Master,0,10,2,3,3,5,10,No
+4292-JKEO,30,Male,Operations,Coordinator,2,47073,4,No,Travel_Rarely,Single,Master,3,11,4,2,1,0,18,No
+9893-FUKX,30,Female,Research & Development,Laboratory Technician,2,55052,9,No,Travel_Rarely,Divorced,Bachelor,4,14,2,2,2,1,14,No
+1255-BMGW,30,Female,Research & Development,Research Scientist,2,50521,3,Yes,Non-Travel,Married,High School,4,7,4,3,3,1,16,No
+6074-GUXI,35,Male,Research & Development,Laboratory Technician,2,47398,11,Yes,Travel_Frequently,Married,Master,2,9,1,1,3,5,36,Yes
+5202-VWWM,38,Male,Research & Development,Research Scientist,3,93158,10,No,Travel_Rarely,Married,PhD,0,17,4,2,3,4,27,No
+4960-NTLO,31,Male,Operations,Operations Analyst,2,58186,3,Yes,Travel_Rarely,Married,Master,4,21,4,1,2,1,35,Yes
+4184-KVXO,27,Female,Research & Development,Research Scientist,2,48866,4,Yes,Travel_Rarely,Single,High School,5,11,1,4,3,3,12,Yes
+1056-SBMY,47,Female,Sales,Manager,5,206700,12,No,Travel_Rarely,Single,Bachelor,3,22,2,4,3,2,0,No
+6900-HEJU,43,Male,Operations,Manager,4,151832,17,Yes,Travel_Rarely,Single,Bachelor,3,1,2,4,2,2,35,No
+8410-OMOL,32,Female,Research & Development,Research Director,4,102011,7,No,Travel_Frequently,Single,Master,3,3,3,2,2,3,36,Yes
+7752-BGGK,37,Female,Sales,Sales Representative,2,44542,10,No,Travel_Rarely,Divorced,Master,2,5,4,1,2,2,10,No
+3139-YPKT,24,Male,Human Resources,HR Executive,2,61328,1,Yes,Non-Travel,Married,Master,3,17,4,2,4,1,3,No
+3870-JJDZ,32,Male,Sales,Manager,3,78782,9,No,Travel_Frequently,Married,Master,1,28,4,1,1,4,41,No
+8746-MPFY,41,Female,Research & Development,Research Director,5,275842,9,No,Travel_Rarely,Divorced,PhD,4,14,2,2,2,5,43,No
+6254-JWZZ,44,Male,Research & Development,Research Director,5,269542,18,Yes,Travel_Rarely,Single,Master,3,14,2,2,2,1,20,No
+1662-IXYV,41,Female,Sales,Sales Representative,1,28269,12,No,Non-Travel,Married,High School,2,4,4,4,3,0,13,No
+5285-RGPJ,44,Male,Research & Development,Manager,5,155894,15,No,Travel_Frequently,Married,High School,5,21,3,4,1,1,40,Yes
+6589-TCES,28,Female,Sales,Manager,4,95726,7,Yes,Non-Travel,Divorced,Bachelor,4,17,3,2,3,0,9,Yes
+4232-WPTW,32,Female,Research & Development,Research Scientist,2,45792,3,No,Travel_Rarely,Married,High School,5,19,3,2,2,3,44,No
+5861-TNQU,27,Female,Research & Development,Research Scientist,3,67312,4,No,Travel_Rarely,Married,Bachelor,0,1,1,3,3,0,42,Yes
+6922-WVTV,30,Male,Human Resources,HR Executive,3,86246,3,No,Non-Travel,Married,Bachelor,3,6,3,4,4,0,33,No
+8596-OOEE,29,Male,Operations,Operations Analyst,2,43286,2,No,Travel_Rarely,Single,Master,4,10,1,3,2,2,27,Yes
+5549-HGPT,30,Male,Operations,Operations Analyst,2,60965,2,No,Travel_Rarely,Married,Bachelor,3,14,4,3,2,0,36,No
+8028-TDTE,27,Male,Sales,Sales Executive,3,60336,2,No,Travel_Rarely,Married,Bachelor,4,6,4,4,3,2,7,No
+4184-EKZU,32,Female,Sales,Manager,5,213996,9,Yes,Travel_Rarely,Married,Master,0,21,3,4,4,3,29,No
+8364-MYGZ,35,Male,Operations,Manager,4,111559,9,No,Travel_Rarely,Married,Bachelor,5,11,3,4,3,5,38,No
+1992-XGQZ,28,Male,Sales,Sales Representative,2,44896,1,Yes,Travel_Frequently,Single,High School,3,16,3,3,3,1,18,No
+2765-IOIG,29,Male,Sales,Sales Executive,2,47184,5,No,Travel_Rarely,Divorced,Bachelor,1,15,1,3,3,2,15,No
+1645-QBXW,32,Male,Sales,Sales Executive,2,42021,8,No,Travel_Rarely,Married,Bachelor,5,9,2,3,3,3,25,No
+2465-GOFD,37,Male,Operations,Manager,3,92755,13,Yes,Travel_Rarely,Married,Bachelor,4,4,2,3,3,2,42,No
+7798-RCBG,38,Female,Sales,Sales Representative,2,62159,12,Yes,Travel_Rarely,Single,Master,1,10,3,1,2,0,37,No
+6480-GKIM,30,Male,Research & Development,Research Scientist,2,46281,10,Yes,Travel_Rarely,Married,PhD,3,1,2,3,2,0,13,No
+4765-SIGQ,29,Female,Research & Development,Laboratory Technician,1,32583,7,No,Travel_Rarely,Married,Bachelor,2,6,4,2,3,4,56,No
+1511-TBAI,26,Female,Human Resources,Recruiter,2,54207,0,No,Travel_Frequently,Married,Bachelor,2,14,1,1,2,0,53,No
+2971-UXVZ,33,Male,Research & Development,Manager,4,151824,10,No,Travel_Rarely,Married,Bachelor,0,10,2,2,1,2,14,No
+8630-NFAS,28,Other,Operations,Operations Analyst,3,82836,3,No,Travel_Rarely,Single,Master,5,15,4,3,3,3,27,No
+5694-LCTL,29,Other,Sales,Sales Executive,2,47056,2,No,Travel_Rarely,Single,Bachelor,0,13,3,4,3,1,15,No
+8073-CTIE,30,Female,Research & Development,Research Scientist,3,70708,10,No,Non-Travel,Married,Bachelor,2,1,3,4,3,0,27,No
+2833-QRBQ,25,Female,Research & Development,Laboratory Technician,1,32557,5,No,Travel_Rarely,Divorced,Bachelor,0,14,2,3,1,2,33,No
+8432-EWYG,37,Female,Sales,Manager,5,182918,7,No,Travel_Rarely,Married,Bachelor,3,14,2,2,4,1,20,No
+2948-NLVM,31,Male,Research & Development,Research Scientist,3,75702,6,No,Travel_Rarely,Single,High School,4,26,4,2,3,0,26,Yes
+6751-VPAM,33,Other,Research & Development,Research Scientist,2,55743,7,No,Travel_Rarely,Single,Bachelor,4,14,3,4,2,3,21,No
+1462-QOCQ,31,Male,Research & Development,Laboratory Technician,2,42589,8,No,Travel_Rarely,Married,Master,1,4,3,4,1,2,14,No
+5080-AMYX,35,Male,Operations,Manager,4,154834,10,Yes,Travel_Rarely,Single,Master,5,23,4,3,2,4,10,Yes
+9604-WLUR,33,Female,Research & Development,Research Scientist,3,90478,3,No,Travel_Rarely,Single,Bachelor,3,13,1,2,2,2,24,No
+9944-LRIP,33,Male,Research & Development,Manager,3,69113,7,No,Travel_Rarely,Married,Bachelor,1,11,3,2,3,2,18,No
+4498-GVPP,28,Other,Sales,Sales Representative,2,54676,2,No,Travel_Rarely,Single,Bachelor,2,17,3,2,3,1,25,No
+5300-NBYN,41,Female,Research & Development,Research Scientist,3,80438,9,No,Travel_Frequently,Married,Bachelor,5,4,3,1,3,1,17,No
+1506-NCRC,45,Female,Sales,Manager,5,278135,14,No,Travel_Frequently,Single,Master,6,2,3,4,3,1,25,No
+3248-PKCW,31,Male,Sales,Sales Executive,4,150982,9,No,Travel_Rarely,Divorced,Bachelor,5,34,2,2,3,0,19,No
+4085-YTZE,33,Female,Operations,Operations Analyst,2,575570,6,No,Travel_Rarely,Single,Master,2,16,4,2,3,0,42,No
+5024-MPWI,39,Female,Human Resources,HR Executive,3,88085,12,No,Travel_Rarely,Married,PhD,0,20,3,2,3,7,23,No
+9020-TDPN,40,Female,Research & Development,Laboratory Technician,1,30143,10,Yes,Travel_Rarely,Married,High School,2,10,3,1,1,3,24,No
+5541-JNHH,38,Female,Research & Development,Research Director,5,221777,10,No,Travel_Rarely,Divorced,Bachelor,4,13,3,3,4,2,24,No
+7658-HHOT,29,Male,Research & Development,Laboratory Technician,1,40053,5,No,Travel_Rarely,Married,Master,0,7,4,4,3,1,24,Yes
+5451-GVPN,36,Male,Operations,Operations Analyst,3,68226,9,Yes,Travel_Rarely,Divorced,Master,1,16,2,2,3,3,31,No
+1397-VSHU,29,Male,Sales,Sales Executive,2,55932,4,No,Travel_Rarely,Married,Bachelor,4,22,1,4,3,0,22,No
+4206-BMLB,38,Female,Operations,Coordinator,1,41048,8,No,Travel_Rarely,Divorced,Bachelor,3,20,3,2,1,2,39,No
+3882-JRPN,29,Male,Operations,Coordinator,1,38964,4,No,Travel_Frequently,Single,Bachelor,1,6,3,2,2,2,20,Yes
+1339-QQBM,27,Male,Research & Development,Laboratory Technician,1,38964,3,No,Travel_Rarely,Single,Master,2,10,4,1,2,0,8,No
+9871-XMQO,33,Male,Human Resources,Manager,4,106103,11,No,Travel_Rarely,Divorced,High School,1,38,4,1,,3,39,No
+5907-LAKP,25,Female,Research & Development,Laboratory Technician,2,58960,1,Yes,Travel_Frequently,Married,High School,4,8,2,3,2,1,24,No
+5020-EUDJ,39,Male,Research & Development,Research Scientist,3,88380,14,No,Travel_Rarely,Divorced,Master,3,8,3,1,1,3,31,No
+5417-BAQG,32,Male,Sales,Sales Executive,3,71284,12,Yes,Travel_Rarely,Married,Bachelor,3,10,3,3,3,3,51,No
+7191-KVWO,45,Female,Operations,Operations Analyst,2,50624,12,Yes,Travel_Rarely,Divorced,Bachelor,4,1,1,3,2,3,33,No
+1009-CFBI,35,Female,Operations,Manager,3,60959,10,No,Non-Travel,Single,PhD,4,10,3,4,3,1,13,No
+9520-VIZT,33,Male,Operations,Coordinator,1,41619,3,No,Travel_Rarely,Single,Master,2,17,4,2,4,3,8,No
+3510-DWRQ,33,Male,Research & Development,Research Director,5,272789,10,No,Travel_Frequently,Divorced,High School,0,16,4,2,2,5,17,No
+7493-SGMN,34,Female,Operations,Coordinator,1,30586,3,Yes,Travel_Frequently,Married,Bachelor,0,27,3,1,1,0,13,Yes
+1535-EJLV,33,Female,Sales,Manager,4, ,8,No,Travel_Rarely,Married,High School,4,1,4,3,2,3,16,Yes
+5660-ECOT,34,Male,Operations,Coordinator,1,34051,3,Yes,Travel_Rarely,Married,PhD,5,3,2,4,3,1,4,No
+6351-GHOE,31,Female,Sales,Sales Representative,1,31294,4,Yes,Travel_Frequently,Single,Bachelor,1,14,3,4,3,3,0,Yes
+8753-UBLF,37,Male,Research & Development,Research Scientist,2,50948,14,No,Travel_Rarely,Single,Bachelor,4,1,2,2,4,2,50,No
+4014-AZFI,43,Female,Research & Development,Research Scientist,3,93411,14,No,Travel_Frequently,Married,Master,2,1,2,1,3,4,28,No
+6447-VVXX,36,Male,Sales,Sales Executive,4,156387,14,No,Travel_Rarely,Single,Bachelor,1,12,2,2,3,1,18,No
+8774-NOTS,31,Male,Research & Development,Research Scientist,2,45048,8,No,Travel_Rarely,Married,Bachelor,5,9,2,2,4,2,25,No
+9954-NAQX,30,Male,Operations,Operations Analyst,3,77761,9,No,Travel_Frequently,Divorced,PhD,3,11,3,1,2,0,15,No
+5023-PADE,25,Female,Human Resources,Manager,3,68174,4,Yes,Travel_Rarely,Divorced,Bachelor,2,11,4,4,4,4,31,No
+5424-FDYO,29,Male,Research & Development,Research Scientist,3,74029,4,Yes,Travel_Rarely,Single,Bachelor,0,32,4,3,1,0,25,Yes
+3388-KFQW,33,Female,Sales,Sales Executive,4,95457,12,No,Travel_Frequently,Married,Bachelor,3,1,1,4,2,4,7,No
+8501-MKUL,35,Male,Research & Development,Laboratory Technician,2,48196,9,No,Travel_Frequently,Married,Bachelor,3,15,3,3,3,5,26,No
+6582-DTZB,34,Male,Operations,Operations Analyst,2,41208,13,No,Non-Travel,Married,Bachelor,4,19,2,1,3,5,31,No
+1372-AJKF,30,Female,Sales,Manager,5, ,6,No,Non-Travel,Married,Bachelor,3,13,4,3,3,1,32,No
+9993-SWRJ,39,Female,Human Resources,HR Executive,2,49244,3,No,Travel_Rarely,Married,High School,2,10,3,3,2,3,13,No
+5056-CKFF,30,Male,Sales,Sales Executive,2,43726,6,No,Non-Travel,Single,PhD,6,5,3,3,2,3,21,No
+1972-NGTV,34,Female,Research & Development,Manager,4,113060,13,Yes,Non-Travel,Married,Bachelor,0,12,2,2,2,0,27,No
+2965-VHEW,38,Female,Research & Development,Manager,5,185866,12,Yes,Travel_Rarely,Married,High School,6,5,2,1,3,0,28,Yes
+7041-KNMV,29,Male,Sales,Sales Representative,1,37322,4,No,Travel_Rarely,Single,Bachelor,5,12,1,4,1,3,12,No
+5705-EJIF,28,Male,Sales,Sales Representative,1,39144,3,Yes,Travel_Rarely,Married,Bachelor,1,13,2,3,2,0,21,No
+9350-UEDI,38,Female,Operations,Operations Analyst,2,40447,12,No,Non-Travel,Married,Bachelor,3,1,3,3,3,0,15,No
+9656-AEAK,34,Female,Operations,Manager,4,110056,9,No,Travel_Rarely,Single,Bachelor,3,1,3,2,2,2,0,No
+5012-KBKL,27,Male,Sales,Sales Representative,2,42270,7,No,Travel_Rarely,Divorced,Bachelor,3,12,3,4,2,1,35,No
+2586-BIAS,35,Female,Research & Development,Manager,5,180065,8,Yes,Travel_Frequently,Single,Bachelor,4,12,3,3,3,2,18,No
+1104-PGZN,29,Female,Operations,Coordinator,1,32997,4,No,Travel_Frequently,Married,High School,4,13,1,1,3,3,21,Yes
+3172-JOBV,39,Female,Sales,Sales Executive,2,59364,12,No,Travel_Frequently,Married,High School,5,11,2,3,3,3,22,No
+2778-CYFG,41,Female,Research & Development,Research Scientist,3,78535,15,No,Non-Travel,Divorced,Master,7,10,1,4,3,4,0,No
+8292-IKIT,35,Female,Research & Development,Research Director,4,94554,11,No,Travel_Frequently,Married,High School,0,1,3,2,3,2,17,No
+3215-BQFR,32,Male,Operations,Manager,3,66935,6,No,Travel_Rarely,Single,Bachelor,3,16,2,4,2,0,25,No
+9486-ETOC,28,Female,Sales,Sales Executive,2,60985,7,Yes,Travel_Frequently,Single,Master,4,21,1,2,3,3,7,No
+2328-CWGP,39,Female,Human Resources,Recruiter,2, ,9,No,Travel_Rarely,Married,Master,3,5,1,4,3,2,10,No
+2255-EFYJ,33,Male,Sales,Manager,4,136389,9,Yes,Travel_Rarely,Married,Bachelor,3,5,3,2,3,2,33,Yes
+3445-ZIQH,35,Male,Human Resources,HR Executive,2,40921,12,No,Travel_Frequently,Married,Bachelor,4,3,3,3,1,0,10,No
+9615-FECB,27,Female,Research & Development,Laboratory Technician,1,40813,7,No,Travel_Rarely,Single,PhD,2,2,4,2,2,0,18,No
+4075-QUCM,33,Male,Research & Development,Laboratory Technician,1,35304,8,No,Travel_Frequently,Married,Bachelor,5,2,1,3,4,0,17,No
+5126-COBM,46,Female,Research & Development,Manager,4,156925,14,Yes,Travel_Frequently,Single,Bachelor,4,14,4,3,3,1,29,No
+6041-NZIJ,34,Male,Sales,Manager,5,191572,11,No,Travel_Rarely,Married,PhD,5,10,4,1,3,0,40,Yes
+5773-HGGG,33,Female,Human Resources,Manager,3,75509,9,Yes,Travel_Rarely,Married,High School,6,1,3,3,3,1,19,No
+2497-UVGP,33,Female,Research & Development,Research Scientist,3,63277,8,Yes,Travel_Frequently,Single,Bachelor,3,12,4,4,3,2,19,Yes
+4028-GAZA,33,Male,Sales,Sales Executive,3,67042,10,No,Travel_Rarely,Single,Bachelor,0,17,3,2,1,0,21,No
+4501-MLTZ,37,Male,Research & Development,Manager,3,86559,9,No,Travel_Rarely,Married,Bachelor,4,2,3,2,2,4,17,No
+9287-ECHO,40,Female,Research & Development,Research Scientist,2,46467,14,No,Travel_Rarely,Single,Master,0,13,3,2,2,1,11,No
+1759-QWDD,37,Female,Operations,Operations Analyst,2,59469,4,No,Travel_Rarely,Single,Master,0,21,1,4,2,2,42,No
+6579-LBNQ,25,Female,Sales,Sales Executive,2,59853,0,No,Non-Travel,Divorced,Bachelor,4,18,3,3,4,0,29,No
+6613-JHPV,38,Female,Human Resources,Manager,5,250994,12,Yes,Travel_Frequently,Married,Master,5,15,3,3,3,4,20,Yes
+8423-ISZF,34,Female,Research & Development,Research Scientist,3,68967,9,No,Travel_Rarely,Single,Master,5,22,4,2,3,0,20,No
+7293-USHE,24,Female,Research & Development,Laboratory Technician,1,39996,0,No,Non-Travel,Married,Master,3,27,3,2,3,0,26,No
+1376-RPEM,34,Female,Sales,Sales Executive,3,69452,9,No,Travel_Frequently,Single,Bachelor,4,5,2,4,1,0,15,No
+1286-JALN,30,Male,Operations,Coordinator,1,39264,3,No,Travel_Rarely,Single,Bachelor,2,9,3,3,2,2,3,No
+8895-ZNDV,29,Female,Operations,Manager,3,62447,9,No,Travel_Frequently,Married,High School,7,15,2,4,4,0,0,No
+3690-PYHA,25,Male,Research & Development,Manager,4,96408,5,No,Travel_Rarely,Married,High School,0,1,4,1,4,5,19,No
+2312-JUTC,32,Male,Operations,Coordinator,2,52814,5,No,Travel_Rarely,Married,Master,1,12,3,2,2,1,24,No
+8356-EXMY,38,Female,Operations,Operations Analyst,2,55950,10,No,Non-Travel,Divorced,PhD,3,11,3,1,4,4,18,No
+4251-GOHC,33,Other,Human Resources,Manager,4,116894,5,No,Non-Travel,Married,Bachelor,7,23,1,2,2,3,12,No
+7912-HQVK,32,Female,Research & Development,Research Scientist,3,78172,10,No,Travel_Rarely,Single,Bachelor,7,17,2,1,3,3,13,Yes
+8401-GVID,36,Female,Research & Development,Research Scientist,2,62539,12,Yes,Travel_Frequently,Single,Master,3,1,1,2,3,0,10,No
+3811-SRKX,30,Female,Operations,Manager,5,262463,9,No,Non-Travel,Divorced,Bachelor,2,14,2,3,4,4,43,No
+8023-MVDO,36,Female,Sales,Sales Representative,2,57433,7,No,Travel_Rarely,Single,High School,1,17,2,1,4,2,37,No
+6997-AYKR,41,Female,Human Resources,Manager,5,257725,16,Yes,Non-Travel,Married,Bachelor,3,1,3,3,3,0,24,No
+9957-AFEB,37,Male,Operations,Manager,5,240686,10,No,Travel_Rarely,Divorced,Master,1,1,3,3,1,3,8,Yes
+6681-OURQ,28,Female,Sales,Manager,3,91122,5,No,Travel_Rarely,Married,Master,6,14,2,3,4,3,38,No
+9108-TRPM,40,Female,Sales,Manager,5,256772,15,No,Travel_Rarely,Single,Master,1,1,1,3,3,2,18,No
+7040-BWIA,33,Male,Sales,Manager,4,93814,13,Yes,Travel_Rarely,Single,Master,1,17,4,2,3,0,26,No
+5819-FUHU,36,Male,Human Resources,HR Executive,3,78209,10,No,Travel_Rarely,Married,Bachelor,8,4,2,3,3,3,0,No
+3914-KMFS,30,Male,Research & Development,Manager,3,74560,6,Yes,Non-Travel,Single,Bachelor,0,29,3,2,2,1,28,No
+8991-YVJI,32,Female,Research & Development,Laboratory Technician,1,39654,11,No,Travel_Rarely,Married,Bachelor,2,9,3,1,2,2,30,No
+2445-KJOD,32,Male,Research & Development,Research Scientist,2,49229,9,No,Non-Travel,Married,Master,2,13,3,4,2,1,36,No
+2427-BYLF,25,Male,Sales,Sales Executive,2,58368,5,No,Travel_Rarely,Married,Bachelor,1,1,2,4,4,0,15,No
+8014-NBKY,32,Female,Sales,Sales Executive,3,84126,8,No,Non-Travel,Divorced,Bachelor,2,3,2,4,3,1,27,No
+5989-TDCZ,40,Female,Sales,Manager,3,87660,13,No,Travel_Rarely,Single,Bachelor,2,25,4,4,3,2,40,No
+2134-GAKK,29,Other,Sales,Sales Executive,4,109835,6,No,Travel_Rarely,Married,Bachelor,0,13,4,4,2,3,6,No
+5795-UNEX,34,Male,Research & Development,Research Scientist,2,44806,9,No,Travel_Frequently,Single,High School,2,14,3,4,3,3,17,No
+2517-BMXA,34,Male,Operations,Operations Analyst,3,61252,10,Yes,Travel_Rarely,Single,High School,4,1,3,2,3,0,11,No
+7208-ESBK,34,Male,Research & Development,Laboratory Technician,2,41168,3,No,Travel_Frequently,Divorced,Master,4,6,2,3,2,2,24,No
+4049-AKFF,42,Female,Research & Development,Manager,5,199794,15,No,Non-Travel,Married,Bachelor,5,27,2,2,,3,28,No
+6246-RJIN,30,Female,Research & Development,Research Director,5,180578,10,No,Travel_Rarely,Married,Bachelor,6,14,3,2,2,3,6,No
+8189-AFSF,37,Female,Sales,Sales Representative,2,52987,14,Yes,Travel_Rarely,Divorced,Bachelor,0,5,2,1,3,2,22,No
+7506-XZXB,33,Male,Sales,Sales Representative,1,40388,5,No,Travel_Rarely,Single,Bachelor,0,11,2,3,2,0,3,No
+7460-BZYZ,42,Male,Human Resources,Manager,3,61034,9,No,Travel_Frequently,Married,Bachelor,6,1,4,3,4,4,39,No
+3743-YXSX,38,Male,Research & Development,Laboratory Technician,2,41247,8,No,Non-Travel,Single,PhD,1,8,3,1,2,3,9,No
+3486-DGFD,36,Female,Operations,Manager,4,143539,13,No,Travel_Rarely,Married,High School,5,15,1,1,2,3,21,No
+5074-GTXX,27,Female,Research & Development,Research Scientist,2,50018,4,No,Travel_Frequently,Single,High School,2,11,2,3,3,0,27,No
+3303-KASV,33,Female,Research & Development,Laboratory Technician,2,58631,7,No,Travel_Rarely,Married,Master,2,12,4,3,3,1,10,No
+1279-YDHO,38,Female,Research & Development,Laboratory Technician,2,59048,11,Yes,Non-Travel,Married,High School,2,15,3,1,1,0,27,No
+8853-HRPI,34,Female,Research & Development,Research Scientist,2,52998,9,No,Travel_Rarely,Divorced,Bachelor,4,17,4,1,4,3,21,No
+5676-BHBD,37,Female,Research & Development,Research Scientist,3,73658,13,No,Travel_Frequently,Married,Bachelor,0,8,4,4,2,2,30,No
+3242-ZION,25,Male,Research & Development,Laboratory Technician,1,28373,0,No,Travel_Frequently,Single,High School,3,8,1,3,3,0,0,No
+8336-DESA,28,Male,Operations,Coordinator,2,51964,6,Yes,Travel_Rarely,Married,High School,3,18,3,2,2,2,14,No
+3866-DWGA,27,Male,Research & Development,Research Scientist,3,76847,7,Yes,Travel_Rarely,Married,High School,0,1,2,2,4,3,33,No
+8167-MNEC,29,Female,Research & Development,Laboratory Technician,1,41718,8,No,Travel_Rarely,Married,Bachelor,3,13,1,3,3,2,1,Yes
+5133-BAXU,27,Male,Research & Development,Laboratory Technician,1, ,1,No,Travel_Rarely,Single,Master,3,18,3,1,3,0,12,No
+7471-ZTQP,26,Male,Sales,Sales Executive,2,53266,3,No,Travel_Rarely,Divorced,PhD,4,1,3,3,2,3,25,No
+6280-NFGX,37,Male,Sales,Sales Executive,4,124922,7,Yes,Travel_Frequently,Divorced,Bachelor,6,11,1,3,3,0,28,Yes
+2458-NBFV,39,Female,Sales,Sales Representative,2,59885,13,Yes,Travel_Frequently,Single,Bachelor,0,24,2,1,1,6,8,No
+1367-XRQU,34,Female,Sales,Sales Representative,1,40518,0,No,Travel_Rarely,Single,Bachelor,1,20,4,3,2,0,9,Yes
+3827-BZAI,32,Male,Sales,Sales Executive,3,74952,7,Yes,Travel_Rarely,Married,Master,0,22,3,3,3,4,43,No
+7938-RQEO,35,Male,Operations,Operations Analyst,3,87771,7,Yes,Travel_Frequently,Single,Bachelor,7,17,3,2,2,2,36,No
+6460-XMLD,36,Male,Operations,Operations Analyst,3,83974,10,No,Travel_Rarely,Married,Bachelor,0,10,2,2,1,5,20,Yes
+6538-DMEF,29,Male,Human Resources,HR Executive,2,51056,4,No,Travel_Frequently,Married,Bachelor,0,12,4,1,2,2,0,No
+8293-TSCN,35,Female,Research & Development,Manager,3,85997,7,No,Travel_Rarely,Single,Bachelor,0,30,3,1,2,3,22,No
+1006-KFHB,29,Female,Human Resources,Recruiter,1,33044,9,No,Travel_Frequently,Single,Bachelor,0,18,4,3,2,0,25,No
+8701-YXPX,24,Male,Research & Development,Research Scientist,3,78019,4,No,Travel_Rarely,Married,Master,2,11,2,4,1,1,35,No
+6348-TFMU,27,Male,Research & Development,Laboratory Technician,2,61456,4,No,Travel_Rarely,Married,PhD,1,30,1,2,2,1,15,Yes
+3208-XTVF,43,Male,Research & Development,Research Director,5,152078,14,Yes,Travel_Rarely,Married,Master,1,1,3,2,,5,11,No
+3060-DQSI,30,Male,Research & Development,Research Scientist,3,71908,8,Yes,Travel_Rarely,Single,Bachelor,1,18,4,3,3,1,10,No
+1819-KZNI,37,Female,Research & Development,Manager,4,131769,7,Yes,Travel_Rarely,Divorced,Master,3,16,3,2,2,0,35,No
+5228-ZMMZ,40,Male,Research & Development,Research Director,5,224511,13,No,Non-Travel,Married,PhD,3,8,1,2,3,4,0,No
+8765-JMEY,35,Male,Research & Development,Laboratory Technician,1,33215,7,No,Travel_Rarely,Divorced,Bachelor,2,10,3,4,1,2,25,No
+9458-MPWP,40,Male,Human Resources,Recruiter,1,40558,10,Yes,Travel_Frequently,Married,PhD,2,17,4,1,3,1,25,No
+4748-XYPK,34,Male,Research & Development,Research Scientist,3,91835,11,Yes,Non-Travel,Divorced,Bachelor,3,5,2,2,2,0,6,No
+5396-BBVN,32,Male,Research & Development,Research Director,5,273736,8,Yes,Non-Travel,Married,Master,3,1,3,4,3,3,6,Yes
+8182-YMYG,28,Female,Research & Development,Research Scientist,2,50283,6,Yes,Travel_Rarely,Married,Master,0,28,3,2,2,4,31,Yes
+6389-WUGB,36,Female,Research & Development,Manager,3,91070,12,No,Travel_Rarely,Married,High School,2,1,1,1,4,1,9,No
+2097-NLFI,38,Female,Research & Development,Manager,4,126526,9,No,Travel_Rarely,Single,Bachelor,1,10,3,3,3,3,21,No
+4947-UTDE,27,Female,Sales,Manager,5,219506,5,No,Travel_Rarely,Single,High School,2,9,4,2,3,0,31,No
+8363-VEIM,43,Male,Research & Development,Manager,5,171084,15,Yes,Travel_Rarely,Single,Bachelor,2,5,3,1,1,5,21,No
+9191-AMFS,25,Male,Research & Development,Laboratory Technician,1,29772,1,Yes,Travel_Rarely,Married,High School,0,11,2,1,1,1,31,No
+8878-WMDA,30,Male,Sales,Manager,3,66704,4,No,Non-Travel,Single,Master,7,9,3,2,3,1,22,No
+3265-GKJN,34,Female,Operations,Operations Analyst,2,58377,7,No,Travel_Rarely,Married,Master,5,8,2,1,1,2,17,No
+7388-NICC,34,Male,Research & Development,Research Director,5,290198,11,Yes,Travel_Rarely,Single,Bachelor,5,1,3,3,3,5,4,No
+1246-LYRY,32,Male,Research & Development,Research Scientist,2,55827,9,Yes,Travel_Rarely,Single,Bachelor,0,8,3,1,3,2,15,No
+2190-LALZ,29,Female,Sales,Sales Representative,2, ,9,Yes,Non-Travel,Married,Master,2,1,3,3,4,2,40,No
+1240-JCRA,39,Female,Operations,Manager,5,186986,12,No,Non-Travel,Married,Bachelor,2,8,2,3,3,3,37,No
+3370-ICTW,39,Female,Sales,Manager,4,129876,9,Yes,Travel_Rarely,Single,PhD,1,10,4,1,3,0,11,No
+7108-PBKN,39,Female,Operations,Coordinator,1,36043,10,No,Travel_Rarely,Single,Bachelor,2,18,1,2,4,2,18,No
+9242-FRTK,42,Male,Operations,Manager,4,152684,11,Yes,Travel_Frequently,Single,Bachelor,2,4,4,4,3,0,28,No
+8888-CBZL,41,Male,Human Resources,HR Executive,2,58564,9,No,Travel_Rarely,Single,High School,6,21,3,2,3,2,23,No
+4270-BBOC,35,Female,Operations,Operations Analyst,2,54380,11,No,Travel_Rarely,Married,Master,0,14,3,3,2,5,39,No
+4495-NLET,38,Male,Research & Development,Manager,3,80125,11,Yes,Travel_Rarely,Single,Master,5,4,1,2,1,1,13,No
+4633-VFCO,32,Female,Operations,Coordinator,2,61537,3,Yes,Travel_Rarely,Married,Bachelor,1,21,2,3,4,2,25,No
+5908-RQGR,41,Female,Research & Development,Laboratory Technician,1, ,12,No,Travel_Rarely,Married,High School,6,6,2,2,2,0,49,No
+3994-XATB,42,Male,Sales,Sales Executive,3,82645,11,No,Non-Travel,Married,High School,0,16,1,4,1,1,0,No
+5832-WOVM,28,Other,Research & Development,Research Director,4,110689,7,No,Travel_Rarely,Divorced,Master,5,4,2,4,3,0,31,No
+1173-FNYZ,33,Female,Sales,Sales Representative,2,59327,9,No,Travel_Frequently,Single,Bachelor,1,10,2,4,3,2,20,No
+4133-EOTR,22,Male,Research & Development,Research Scientist,3,59781,2,No,Travel_Rarely,Single,Bachelor,2,6,4,1,2,0,24,Yes
+1747-QTWY,25,Female,Research & Development,Laboratory Technician,2,47410,1,No,Non-Travel,Divorced,Bachelor,1,12,3,1,2,1,34,Yes
+1971-NPSS,34,Other,Research & Development,Laboratory Technician,2,48511,4,No,Travel_Rarely,Single,Master,0,12,1,4,2,2,30,No
+7143-HAAM,37,Male,Sales,Sales Executive,2,40243,7,No,Non-Travel,Married,High School,4,10,2,3,3,3,35,No
+3448-HZHJ,36,Female,Research & Development,Laboratory Technician,1,33905,5,No,Travel_Rarely,Married,Master,5,6,2,1,4,3,32,No
+3229-TAJV,38,Female,Research & Development,Manager,4,127098,6,No,Travel_Rarely,Married,Bachelor,1,13,2,2,4,0,12,No
+3935-ZAWE,36,Male,Sales,Sales Executive,2,55233,9,Yes,Travel_Rarely,Married,Bachelor,2,1,2,2,4,2,39,No
+3800-CLQZ,33,Male,Research & Development,Research Scientist,3,86594,7,No,Travel_Rarely,Married,Bachelor,2,5,3,3,3,0,17,No
+2543-MRQB,36,Female,Sales,Manager,4,155773,8,Yes,Non-Travel,Single,High School,1,13,3,2,4,0,34,No
+3262-FXYP,22,Male,Research & Development,Laboratory Technician,1,31201,2,No,Travel_Rarely,Married,Bachelor,0,11,1,3,3,0,30,Yes
+7905-LSTW,28,Male,Research & Development,Laboratory Technician,1,43370,0,Yes,Travel_Frequently,Married,Master,1,15,4,3,1,0,17,No
+3140-QCNK,40,Female,Operations,Operations Analyst,3,90836,10,Yes,Travel_Frequently,Married,Bachelor,1,21,1,1,1,3,30,Yes
+2468-NVVX,31,Female,Research & Development,Research Scientist,2,42625,5,No,Travel_Rarely,Divorced,Master,4,16,1,3,3,0,24,No
+9209-BLMR,38,Male,Operations,Manager,4,152147,14,No,Travel_Frequently,Divorced,High School,3,5,2,2,3,0,29,No
+1592-ONMG,25,Male,Sales,Sales Executive,2,55431,2,Yes,Travel_Rarely,Divorced,Bachelor,3,9,4,2,3,2,8,No
+6252-IVED,33,Female,Sales,Manager,5,223177,12,No,Travel_Rarely,Single,Bachelor,0,9,3,3,3,2,0,No
+4614-GRKZ,38,Female,Research & Development,Laboratory Technician,2,41267,4,No,Travel_Rarely,Married,Bachelor,3,6,1,4,4,4,10,No
+5375-LOYX,29,Male,Research & Development,Research Director,5,240877,5,No,Travel_Frequently,Divorced,Master,5,19,2,3,4,0,52,No
+7335-XTYQ,40,Female,Research & Development,Manager,4,114636,12,No,Non-Travel,Single,PhD,4,8,1,2,3,3,13,No
+7247-MJOF,25,Male,Research & Development,Manager,3,84544,0,No,Travel_Rarely,Married,PhD,4,34,3,3,2,0,22,No
+7806-DJYK,26,Female,Operations,Coordinator,1,29459,6,No,Non-Travel,Married,Master,0,12,2,2,4,0,39,No
+5601-KFGL,30,Female,Operations,Operations Analyst,2,58571,0,No,Travel_Frequently,Married,Bachelor,1,19,4,1,3,0,37,No
+3418-HOOO,34,Male,Research & Development,Research Scientist,3,60292,9,No,Non-Travel,Single,Bachelor,0,16,1,4,2,2,0,Yes
+3490-PVFX,27,Male,Research & Development,Research Scientist,3,83570,2,Yes,Travel_Rarely,Single,Master,5,1,3,3,2,2,35,Yes
+2992-GMTL,37,Female,Research & Development,Laboratory Technician,2,55978,12,No,Travel_Frequently,Married,Master,0,27,3,2,2,1,30,No
+8253-HWTG,39,Male,Operations,Operations Analyst,2, ,10,No,Travel_Frequently,Married,Bachelor,3,1,3,1,1,0,21,No
+1746-QFMT,32,Female,Sales,Manager,5,147662,5,Yes,Travel_Rarely,Married,Master,0,6,3,3,4,2,14,No
+8122-WYIR,36,Male,Operations,Manager,4,158537,11,No,Non-Travel,Divorced,High School,4,12,1,3,2,2,20,No
+3527-WVVU,34,Female,Operations,Coordinator,2,64321,9,Yes,Travel_Frequently,Divorced,Bachelor,3,2,3,1,3,0,13,No
+9057-IDHA,31,Female,Sales,Sales Representative,2,56701,8,Yes,Travel_Rarely,Married,High School,3,9,4,3,2,2,15,Yes
+5535-ZPBL,32,Male,Research & Development,Research Scientist,2,58082,5,Yes,Travel_Rarely,Divorced,Bachelor,8,14,1,3,3,3,25,No
+6861-ZFBP,39,Male,Operations,Manager,3,81042,8,No,Travel_Rarely,Single,High School,3,23,3,2,4,2,16,No
+9715-SUOM,35,Female,Research & Development,Manager,4,93753,12,No,Travel_Frequently,Married,Master,8,16,3,4,3,2,7,No
+4407-UVSW,27,Male,Sales,Sales Representative,1,35175,3,No,Travel_Rarely,Married,Bachelor,3,18,2,1,2,1,35,No
+5461-JSUO,28,Female,Operations,Coordinator,1,33539,5,No,Travel_Frequently,Married,Bachelor,0,1,4,1,3,3,14,No
+1553-IKBA,33,Female,Research & Development,Research Scientist,2,52431,6,No,Non-Travel,Married,High School,0,9,3,2,2,2,17,No
+8634-XAFL,27,Female,Research & Development,Laboratory Technician,1, ,7,No,Travel_Rarely,Single,Master,3,1,2,2,3,3,22,No
+5786-XHJW,35,Male,Research & Development,Laboratory Technician,2,58828,4,Yes,Travel_Frequently,Divorced,Bachelor,1,15,4,2,3,4,46,No
+3807-EHBS,29,Male,Research & Development,Research Scientist,3,81774,6,No,Travel_Rarely,Divorced,High School,9,6,3,2,1,0,33,No
+8846-KJQL,40,Male,Research & Development,Research Director,5,163896,8,Yes,Travel_Rarely,Married,Bachelor,0,17,3,3,4,0,19,Yes
+6828-DEYD,31,Female,Research & Development,Manager,4,101703,4,No,Travel_Frequently,Divorced,PhD,0,19,4,3,4,2,21,No
+5249-WKMM,38,Male,Research & Development,Laboratory Technician,2,48963,9,No,Travel_Frequently,Married,Bachelor,2,10,2,1,2,3,31,No
+7810-QXWV,42,Female,Operations,Operations Analyst,2,55637,8,No,Travel_Rarely,Married,Master,5,25,1,3,3,2,25,No
+1615-JGKB,33,Female,Research & Development,Research Scientist,3,68372,10,No,Travel_Rarely,Single,Master,0,12,1,4,3,3,14,No
+3233-AEKM,31,Male,Sales,Sales Representative,1,35941,4,Yes,Travel_Frequently,Single,Bachelor,3,11,4,1,3,3,7,Yes
+1928-FIUL,30,Male,Research & Development,Laboratory Technician,1,36220,10,Yes,Travel_Rarely,Single,PhD,2,17,1,4,3,1,29,No
+1268-COWF,42,Female,Human Resources,HR Executive,2,55889,14,No,Travel_Rarely,Divorced,Bachelor,6,24,3,3,2,3,22,No
+3996-IBML,40,Female,Sales,Sales Representative,2,61556,10,Yes,Travel_Rarely,Single,Master,1,9,3,2,2,1,11,No
+3415-HPHU,37,Female,Research & Development,Research Scientist,2,42623,5,No,Travel_Rarely,Married,Bachelor,0,22,3,3,4,5,33,Yes
+8941-JWBZ,29,Male,Sales,Sales Representative,1,32969,3,No,Travel_Frequently,Divorced,High School,1,21,4,3,2,0,45,No
+3978-FALJ,32,Female,Research & Development,Laboratory Technician,1,37045,8,No,Travel_Rarely,Married,Master,3,6,2,2,4,0,27,No
+9177-QTSK,33,Male,Research & Development,Research Scientist,2,57258,10,Yes,Travel_Frequently,Married,Master,0,11,2,2,3,1,41,Yes
+6186-NHIF,30,Male,Sales,Sales Executive,3, ,6,No,Travel_Rarely,Married,Master,1,2,4,1,2,3,47,No
+7725-GBES,36,Female,Research & Development,Manager,5,253731,9,No,Travel_Rarely,Single,Bachelor,6,16,1,3,3,2,34,Yes
+6564-DGGX,41,Female,Research & Development,Research Director,4,155583,11,Yes,Travel_Frequently,Married,High School,3,15,3,3,4,1,31,Yes
+8134-RNRP,38,Female,Human Resources,Recruiter,1,35521,9,No,Non-Travel,Single,Master,2,21,3,3,4,1,25,No
+9592-PHKQ,35,Male,Research & Development,Research Director,5,258450,9,Yes,Travel_Rarely,Married,Bachelor,0,3,2,1,1,0,26,Yes
+5658-FTIR,34,Female,Research & Development,Manager,4,150055,9,No,Travel_Rarely,Divorced,Bachelor,1,2,4,2,3,4,31,No
+3635-QWGD,35,Male,Operations,Coordinator,1,31567,3,Yes,Travel_Rarely,Divorced,Master,3,20,4,1,3,2,19,Yes
+9674-HRWA,38,Male,Human Resources,HR Executive,2,52420,13,No,Travel_Rarely,Married,Master,0,3,2,2,4,0,25,No
+4388-QTMV,31,Female,Operations,Manager,3,81495,5,No,Non-Travel,Divorced,Master,4,21,2,3,4,0,47,No
+9287-ZFGH,36,Male,Sales,Sales Representative,1,28886,4,No,Travel_Frequently,Single,PhD,0,22,2,3,2,2,18,No
+7065-SFAU,30,Female,Operations,Operations Analyst,2,42804,2,No,Non-Travel,Married,Master,1,22,3,3,2,2,18,No
+1272-WXEW,23,Female,Research & Development,Research Scientist,3,92237,2,Yes,Travel_Rarely,Married,Bachelor,1,20,2,2,2,0,19,No
+8280-XJES,27,Male,Operations,Coordinator,2, ,5,No,Travel_Frequently,Single,Bachelor,6,12,2,3,3,1,5,No
+5656-MICQ,39,Male,Research & Development,Research Director,5,272121,14,No,Travel_Rarely,Single,Master,5,1,3,2,2,2,36,No
+3730-VUQZ,43,Male,Research & Development,Laboratory Technician,1,43115,10,Yes,Travel_Rarely,Single,Master,1,10,4,2,1,2,25,No
+4112-VZBK,33,Male,Sales,Sales Executive,4,149532,5,No,Travel_Rarely,Married,Master,1,21,2,1,1,2,16,Yes
+6651-XMYV,36,Female,Research & Development,Research Scientist,3,68833,8,No,Travel_Frequently,Married,Bachelor,6,1,2,3,3,2,3,Yes
+2938-QPFN,42,Male,Operations,Manager,3,65048,13,Yes,Non-Travel,Married,PhD,5,10,3,3,,0,20,No
+7567-LFJB,41,Male,Research & Development,Manager,3,75674,13,No,Travel_Rarely,Married,PhD,1,7,2,3,3,1,19,No
+8870-MJRJ,38,Male,Sales,Sales Executive,4,146880,10,No,Travel_Rarely,Single,High School,6,8,1,3,4,4,32,No
+1054-XHME,36,Female,Sales,Manager,3,63298,6,No,Travel_Rarely,Married,Bachelor,2,1,3,3,2,5,19,No
+3790-VLEW,35,Male,Operations,Coordinator,1,28932,8,No,Travel_Rarely,Divorced,High School,3,20,2,3,3,1,29,No
+6842-YEJO,41,Female,Operations,Manager,5,221281,17,No,Non-Travel,Married,Bachelor,2,11,2,3,1,1,27,No
+2124-WGHU,34,Male,Sales,Sales Executive,2,43852,6,No,Travel_Rarely,Single,Bachelor,3,29,2,2,1,0,23,Yes
+8293-WJNK,29,Male,Operations,Coordinator,2,42234,3,No,Travel_Rarely,Married,Bachelor,4,4,3,2,2,0,33,No
+2069-JHGM,43,Male,Research & Development,Research Director,5,187804,15,No,Travel_Rarely,Single,Master,5,1,3,3,3,0,19,No
+6576-FDWC,34,Female,Sales,Sales Executive,4,141001,12,No,Travel_Rarely,Single,PhD,1,5,2,2,4,1,8,No
+6710-YQEQ,39,Male,Operations,Manager,3,77936,9,No,Travel_Frequently,Single,High School,0,6,3,4,4,2,21,No
+6376-YSQJ,29,Male,Human Resources,Recruiter,2,50919,1,No,Travel_Rarely,Married,Bachelor,2,1,2,3,3,0,25,Yes
+5026-TPRC,41,Male,Research & Development,Manager,5,268369,17,No,Travel_Frequently,Single,Bachelor,0,9,2,3,2,2,23,No
+4403-HZLC,31,Male,Sales,Sales Executive,4,141928,9,No,Travel_Frequently,Married,Master,2,7,2,3,1,0,36,No
+8771-JEUK,32,Female,Research & Development,Laboratory Technician,2,57547,8,No,Travel_Frequently,Married,Bachelor,2,8,2,1,2,0,40,No
+9698-PGMY,36,Male,Research & Development,Manager,3,67078,11,No,Travel_Frequently,Married,High School,1,28,3,4,1,0,15,No
+2408-UKMM,30,Female,Research & Development,Research Scientist,2,45414,3,No,Travel_Rarely,Single,Master,4,6,1,1,3,3,23,No
+7196-NAKH,34,Male,Research & Development,Research Scientist,3,60832,6,No,Travel_Frequently,Single,PhD,4,7,4,3,2,0,24,No
+3038-BGVR,31,Male,Sales,Sales Representative,1,41071,7,No,Travel_Rarely,Single,Master,4,1,3,3,4,0,19,No
+1735-NPMI,35,Male,Sales,Manager,5,164318,7,No,Travel_Frequently,Married,Bachelor,2,20,4,1,3,2,32,No
+8433-EPDO,30,Male,Research & Development,Laboratory Technician,2,56666,10,No,Travel_Frequently,Single,Master,2,10,3,3,1,5,30,No
+9984-POUX,36,Female,Research & Development,Research Scientist,2,47344,10,Yes,Travel_Rarely,Married,Master,1,21,3,2,1,2,10,No
+3733-BICU,34,Female,Operations,Manager,3,78091,12,Yes,Travel_Frequently,Married,High School,0,6,2,3,2,2,1,No
+4935-RUCB,43,Female,Sales,Manager,4,127167,12,No,Travel_Rarely,Single,Bachelor,7,10,3,2,2,4,34,No
+3361-FJAI,36,Male,Operations,Operations Analyst,2,40780,8,No,Travel_Rarely,Married,Bachelor,2,23,2,3,1,0,23,No
+1575-BTKY,30,Male,Operations,Operations Analyst,3,81242,7,Yes,Travel_Rarely,Married,Bachelor,1,12,4,3,1,3,25,No
+4104-YYBU,35,Female,Sales,Sales Representative,1,36001,7,Yes,Travel_Rarely,Married,High School,1,12,3,2,2,0,46,Yes
+9126-DSFR,32,Female,Operations,Manager,4,165146,6,Yes,Travel_Rarely,Married,Master,4,18,1,2,2,4,33,Yes
+2348-EXVX,37,Female,Research & Development,Laboratory Technician,2,46365,8,Yes,Travel_Frequently,Married,High School,5,8,3,4,3,3,23,Yes
+3194-ILWL,34,Female,Sales,Sales Executive,3,93338,9,No,Non-Travel,Married,Master,0,21,2,3,3,2,10,No
+9416-VNEG,32,Male,Sales,Manager,3,85720,5,No,Travel_Frequently,Divorced,PhD,3,19,4,1,2,2,24,Yes
+7613-SXXY,34,Male,Sales,Manager,3,870610,14,No,Travel_Rarely,Married,Bachelor,5,9,1,3,3,0,17,No
+1159-FCFG,35,Female,Operations,Operations Analyst,2,59020,9,Yes,Travel_Rarely,Single,Bachelor,6,11,2,3,3,0,0,Yes
+9537-SYYS,29,Female,Human Resources,Recruiter,1,29293,6,No,Travel_Frequently,Married,Bachelor,3,21,4,3,4,0,10,No
+1732-MARZ,33,Female,Operations,Coordinator,1,32877,12,Yes,Travel_Rarely,Divorced,Master,2,1,2,1,1,0,20,No
+8301-CDQC,34,Female,Research & Development,Research Director,5,262787,8,Yes,Travel_Rarely,Single,Master,4,15,3,2,2,4,11,No
+5102-JSWI,31,Female,Operations,Operations Analyst,2,56334,6,Yes,Travel_Rarely,Single,Master,2,15,2,2,4,1,27,Yes
+1018-EMEB,32,Female,Sales,Sales Executive,2, ,7,No,Non-Travel,Married,High School,1,20,1,1,3,1,37,Yes
+6439-DRDV,31,Male,Research & Development,Laboratory Technician,1,37318,8,No,Travel_Rarely,Married,Bachelor,3,21,1,1,3,2,26,No
+8508-CACX,34,Male,Operations,Manager,3,73807,8,No,Travel_Rarely,Single,Bachelor,1,20,2,3,2,0,32,No
+5236-JMXB,33,Male,Human Resources,Recruiter,1,36876,13,No,Non-Travel,Married,High School,3,2,3,4,4,1,36,No
+3439-IHLR,28,Male,Human Resources,Recruiter,2,54947,6,No,Travel_Frequently,Married,Bachelor,1,18,4,4,4,3,28,No
+5522-CTON,29,Female,Operations,Operations Analyst,3,66463,9,Yes,Travel_Rarely,Married,Bachelor,3,15,3,4,4,1,12,No
+6131-IZGJ,32,Male,Research & Development,Research Director,5,229208,8,No,Travel_Rarely,Single,Bachelor,3,10,2,3,3,3,19,Yes
+9078-YGRR,35,Female,Research & Development,Laboratory Technician,1,37480,11,No,Travel_Rarely,Divorced,Master,4,5,4,3,4,2,20,No
+1299-LDDB,34,Female,Research & Development,Laboratory Technician,2,44103,12,No,Travel_Rarely,Married,Bachelor,2,12,4,3,1,5,19,No
+1957-GFBW,37,Male,Research & Development,Research Scientist,2,46552,12,No,Travel_Frequently,Married,Master,3,26,3,3,1,2,35,No
+7356-EYLV,29,Female,Sales,Manager,3,94193,6,No,Travel_Rarely,Divorced,PhD,7,23,2,2,2,1,32,No
+9658-VOQX,32,Male,Research & Development,Laboratory Technician,2,49141,6,No,Travel_Rarely,Single,Master,4,14,2,3,3,2,17,No
+7294-IPPY,34,Female,Research & Development,Laboratory Technician,2,42333,6,No,Travel_Rarely,Married,High School,0,7,3,4,1,0,26,No
+4181-ZYEG,37,Male,Operations,Manager,3,72225,10,No,Travel_Rarely,Married,Bachelor,1,3,2,3,1,0,24,No
+2939-HSLW,37,Male,Operations,Manager,3,71794,9,Yes,Travel_Rarely,Single,High School,8,18,4,3,2,3,24,Yes
+2843-TRHS,29,Male,Research & Development,Research Scientist,3,85328,6,No,Travel_Frequently,Single,Bachelor,3,17,1,3,2,6,31,No
+7359-WJMW,38,Other,Operations,Coordinator,2,58044,11,No,Travel_Rarely,Single,Bachelor,0,13,3,2,4,3,18,No
+2821-ERYC,35,Female,Human Resources,Manager,4,128792,10,Yes,Travel_Rarely,Married,Master,0,13,3,2,2,0,0,Yes
+5795-NYXL,33,Male,Operations,Operations Analyst,3,78047,8,Yes,Travel_Rarely,Married,Bachelor,1,3,3,2,3,2,27,No
+4739-QAYF,32,Male,Operations,Coordinator,1,31756,8,Yes,Travel_Rarely,Married,Master,5,1,4,2,3,1,16,No
+1748-ONNI,36,Male,Research & Development,Research Scientist,3,84137,6,No,Travel_Rarely,Single,PhD,2,4,1,4,2,1,8,Yes
+1494-ZIQQ,38,Female,Human Resources,HR Executive,2,45714,9,No,Travel_Rarely,Single,Master,0,1,3,4,2,3,25,No
+8029-IYAK,34,Female,Research & Development,Research Director,5,204872,12,No,Travel_Rarely,Married,Master,4,7,3,2,4,2,0,No
+3133-OXGF,30,Male,Research & Development,Laboratory Technician,1,33194,4,No,Travel_Rarely,Married,Bachelor,4,19,3,3,1,4,26,No
+7621-SRHB,32,Female,Research & Development,Manager,4,101477,9,No,Travel_Frequently,Divorced,PhD,9,15,4,2,2,0,17,No
+1414-COOY,30,Male,Research & Development,Laboratory Technician,1,34106,4,Yes,Travel_Rarely,Single,Bachelor,2,5,2,3,4,2,24,No
+8218-FSIZ,36,Female,Sales,Manager,5,245872,11,No,Travel_Rarely,Divorced,Bachelor,4,11,3,2,3,1,35,No
+9081-FRCF,40,Female,Operations,Coordinator,2,60295,8,Yes,Travel_Frequently,Single,Bachelor,6,16,1,3,2,1,10,Yes
+9015-ITXU,27,Male,Sales,Sales Representative,1,38475,5,No,Travel_Frequently,Divorced,High School,6,13,1,4,4,2,16,No
+7085-YJHT,27,Male,Research & Development,Laboratory Technician,1,32720,4,Yes,Non-Travel,Married,High School,7,3,2,4,1,4,34,No
+4706-KJKZ,34,Female,Sales,Manager,3,68539,5,No,Travel_Frequently,Single,Bachelor,2,19,4,3,1,0,23,No
+9820-UHDE,43,Female,Operations,Manager,4,142098,16,No,Non-Travel,Single,Bachelor,4,17,3,2,3,5,28,No
+7089-IFCA,30,Male,Research & Development,Research Scientist,3,98261,5,Yes,Travel_Rarely,Married,High School,1,13,2,4,4,1,20,No
+9334-UMIM,45,Female,Research & Development,Manager,5,178880,16,Yes,Travel_Rarely,Single,Master,5,10,1,2,1,4,28,Yes
+4772-KLAK,35,Male,Research & Development,Laboratory Technician,1,28691,8,No,Travel_Rarely,Single,Bachelor,2,9,3,2,1,5,36,Yes
+5167-UZVK,24,Male,Sales,Sales Executive,2,51940,2,No,Travel_Rarely,Single,Master,2,14,1,3,3,2,30,No
+6864-TBFK,37,Female,Sales,Sales Executive,3,76628,8,No,Travel_Frequently,Single,Master,4,11,2,3,1,1,23,No
+7519-PEVS,32,Male,Operations,Operations Analyst,2,57286,10,No,Travel_Rarely,Married,Master,4,16,3,3,3,1,27,No
+5913-OFRN,36,Female,Research & Development,Manager,3,69774,7,Yes,Travel_Rarely,Single,Bachelor,0,4,2,4,2,1,30,Yes
+6614-BSLN,33,Female,Research & Development,Laboratory Technician,2,58470,6,Yes,Travel_Rarely,Married,Bachelor,3,17,3,1,3,2,30,No
+1094-WBNA,28,Male,Human Resources,Recruiter,2,55072,4,No,Non-Travel,Married,Bachelor,2,26,3,2,1,3,16,No
+7941-CONV,41,Male,Research & Development,Laboratory Technician,1, ,7,No,Travel_Rarely,Married,High School,5,16,1,2,4,3,28,No
+4221-OFOP,32,Male,Sales,Sales Executive,3,93361,9,Yes,Travel_Rarely,Married,Bachelor,2,21,1,2,2,2,9,No
+9100-TTSG,35,Female,Research & Development,Research Director,4,149290,12,Yes,Travel_Rarely,Married,Bachelor,4,15,2,2,3,2,8,No
+3711-LJYR,29,Female,Research & Development,Laboratory Technician,1,30770,8,No,Travel_Frequently,Married,High School,1,8,4,3,2,4,22,Yes
+5563-HKYS,28,Male,Sales,Manager,3,73812,6,No,Non-Travel,Single,Master,2,1,3,2,2,1,30,No
+7146-CRYO,33,Female,Operations,Manager,4,136919,8,No,Travel_Rarely,Single,Master,5,17,4,1,2,3,6,Yes
+1979-EOPW,32,Female,Research & Development,Manager,3,89127,9,No,Travel_Rarely,Divorced,Bachelor,3,5,1,3,2,4,27,No
+9342-HGAM,33,Female,Sales,Sales Executive,2,42645,7,No,Travel_Rarely,Married,Bachelor,5,5,3,3,3,0,5,No
+4572-QYKV,33,Male,Sales,Manager,4, ,7,No,Travel_Frequently,Divorced,Bachelor,3,1,2,4,,1,34,Yes
+5959-SEED,24,Male,Sales,Sales Representative,2,58149,1,Yes,Travel_Rarely,Married,High School,3,1,4,4,1,0,30,No
+9338-TCVS,42,Female,Operations,Manager,4,143401,11,No,Travel_Rarely,Married,Master,0,1,2,2,,1,17,No
+1494-GWWS,35,Female,Sales,Manager,3,69192,8,No,Travel_Rarely,Married,Bachelor,1,6,1,2,2,0,6,No
+1032-LITQ,25,Female,Research & Development,Manager,3,69761,4,Yes,Travel_Rarely,Divorced,Master,0,1,2,3,4,2,25,No
+7175-UIVH,30,Female,Sales,Sales Executive,4,95413,8,No,Travel_Rarely,Single,PhD,5,4,1,1,4,0,23,Yes
+3557-NUJB,25,Female,Sales,Sales Representative,1,43111,1,Yes,Travel_Rarely,Married,Bachelor,2,1,3,4,4,0,17,No
+1494-VAOE,33,Female,Sales,Sales Executive,3,61286,8,No,Travel_Rarely,Divorced,Master,4,6,1,3,2,0,32,No
+1274-HTDO,40,Female,Research & Development,Manager,3,71118,12,Yes,Travel_Frequently,Married,Master,0,6,4,3,1,0,35,Yes
+5837-ZVVE,40,Male,Research & Development,Research Director,5, ,16,Yes,Travel_Rarely,Married,Bachelor,0,17,4,1,3,0,14,Yes
+5811-HMKE,36,Female,Operations,Manager,4,129052,13,Yes,Travel_Rarely,Married,Bachelor,0,2,4,4,2,1,0,No
+9356-REDL,40,Female,Operations,Operations Analyst,3,66179,12,Yes,Travel_Rarely,Married,Bachelor,0,4,3,2,,1,15,No
+3853-EXBI,39,Male,Research & Development,Research Scientist,2,51140,9,Yes,Travel_Rarely,Divorced,Bachelor,2,19,4,4,4,2,15,No
+3528-SXTZ,32,Female,Human Resources,HR Executive,2,52232,11,No,Travel_Rarely,Single,Bachelor,4,12,2,2,3,3,28,No
+5047-DKGT,30,Male,Sales,Sales Representative,1,28931,6,No,Travel_Frequently,Single,Bachelor,3,20,4,4,2,2,6,No
+4716-BJXS,38,Female,Research & Development,Research Scientist,2,53982,13,No,Travel_Rarely,Single,Bachelor,4,4,1,3,4,2,39,No
+3479-BQFH,40,Female,Research & Development,Laboratory Technician,2,60752,10,No,Travel_Frequently,Married,PhD,2,17,4,4,3,3,9,No
+7591-REAC,35,Female,Sales,Sales Executive,4,125886,8,No,Non-Travel,Married,Master,0,1,4,1,2,2,35,Yes
+3676-KHCV,35,Male,Research & Development,Research Director,5,174203,12,Yes,Travel_Rarely,Divorced,High School,3,13,1,1,3,4,2,No
+2162-SGQP,31,Male,Research & Development,Research Scientist,2,46051,9,No,Travel_Rarely,Married,Bachelor,0,20,2,1,2,8,49,No
+8707-NKCY,22,Male,Operations,Coordinator,2,63908,0,Yes,Travel_Frequently,Divorced,Bachelor,0,8,2,4,1,0,30,No
+6800-QALL,34,Male,Sales,Sales Representative,1,36668,11,No,Travel_Rarely,Single,PhD,0,13,1,1,2,5,23,No
+6107-DRIA,38,Male,Human Resources,Recruiter,1,33357,8,No,Travel_Frequently,Single,High School,3,22,2,4,3,3,14,No
+1344-VORR,31,Female,Research & Development,Research Scientist,2,55225,5,No,Travel_Rarely,Married,Bachelor,3,14,2,4,2,2,30,No
+1875-YYNP,34,Female,Research & Development,Research Director,5,240189,12,No,Travel_Rarely,Single,Master,8,18,2,1,3,4,16,No
+7386-MDDK,35,Female,Sales,Sales Executive,4,96590,10,No,Travel_Rarely,Married,Bachelor,4,12,2,3,3,3,36,No
+5563-JPXW,35,Female,Human Resources,Recruiter,1,32050,12,No,Travel_Frequently,Single,Master,4,1,4,4,1,5,32,No
+5066-KWYS,30,Male,Research & Development,Laboratory Technician,1,33506,5,Yes,Travel_Rarely,Single,Bachelor,1,18,2,4,2,4,34,No
+1137-LBEX,32,Male,Sales,Sales Executive,4,96689,8,No,Travel_Rarely,Single,PhD,3,11,1,1,3,4,5,No
+4277-YOYL,34,Female,Sales,Sales Executive,3,75420,10,Yes,Travel_Frequently,Married,High School,0,25,3,2,2,1,35,No
+3245-BKJX,34,Male,Sales,Sales Executive,4,89173,9,No,Travel_Frequently,Single,Bachelor,2,17,4,3,2,1,46,No
+3750-TZVL,37,Male,Research & Development,Research Scientist,3,91551,10,Yes,Travel_Rarely,Married,Bachelor,5,13,3,3,4,3,17,No
+2030-LQLA,41,Male,Research & Development,Manager,5,152623,15,No,Travel_Rarely,Married,Bachelor,0,16,2,1,2,1,24,No
+8247-SIBW,36,Female,Research & Development,Laboratory Technician,2,60194,12,No,Travel_Rarely,Married,Bachelor,3,1,3,3,2,6,22,No
+4519-NKMD,26,Female,Sales,Sales Representative,2,48712,6,No,Travel_Rarely,Married,Master,0,26,4,4,1,0,21,No
+1097-ZUDS,33,Female,Research & Development,Laboratory Technician,2,55184,8,No,Travel_Rarely,Single,High School,4,6,1,4,,5,13,No
+8539-MTSU,39,Male,Research & Development,Laboratory Technician,2,51768,11,No,Travel_Rarely,Married,Master,1,23,1,2,2,2,32,No
+3870-QIJE,26,Female,Research & Development,Research Scientist,2,54799,4,No,Travel_Rarely,Married,Master,4,18,4,2,2,2,16,No
+4623-DAAW,33,Male,Operations,Manager,3,81140,9,No,Non-Travel,Single,Bachelor,0,21,3,3,1,2,17,No
+5894-XPAZ,40,Female,Sales,Sales Representative,2,43728,8,No,Travel_Rarely,Single,High School,0,1,2,1,4,3,20,No
+8753-ZYLQ,35,Female,Research & Development,Research Scientist,2,43518,1,No,Travel_Rarely,Married,Master,1,1,4,2,4,1,40,No
+7744-XCJS,27,Female,Sales,Sales Representative,2,52916,5,No,Travel_Frequently,Single,Master,4,2,1,3,3,2,8,No
+6160-KAJT,34,Male,Sales,Sales Executive,2,44615,9,Yes,Travel_Rarely,Divorced,High School,3,10,4,3,3,1,6,No
+2709-KTJR,30,Female,Human Resources,Recruiter,1,37786,5,No,Travel_Rarely,Divorced,Master,2,5,3,2,4,0,15,No
+9257-WPCQ,35,Male,Operations,Operations Analyst,2,47256,8,No,Non-Travel,Married,Bachelor,2,25,3,2,3,0,31,No
+8660-XSTR,37,Male,Human Resources,Manager,4,132894,10,No,Travel_Frequently,Married,Master,6,12,4,1,2,2,39,Yes
+3305-NCMM,36,Male,Research & Development,Laboratory Technician,2,60924,5,No,Travel_Frequently,Single,Bachelor,3,13,2,4,2,0,0,No
+5499-AABM,29,Male,Sales,Sales Executive,3,60638,2,No,Travel_Rarely,Married,Bachelor,2,15,3,3,4,2,44,No
+4302-QNRN,36,Male,Research & Development,Manager,4,157000,13,No,Travel_Rarely,Single,Master,0,21,2,2,3,2,15,No
+1794-RTXR,32,Female,Research & Development,Manager,4,143451,7,No,Travel_Frequently,Married,Bachelor,4,1,3,4,2,2,27,No
+7377-TIQA,43,Female,Research & Development,Manager,4,109539,11,No,Non-Travel,Single,Bachelor,5,13,1,2,4,0,31,No
+1739-EVNA,49,Male,Research & Development,Research Director,5,275723,17,No,Travel_Rarely,Divorced,High School,0,1,3,4,2,0,24,No
+8533-PJRN,34,Female,Sales,Sales Executive,2,61855,6,No,Travel_Frequently,Married,Bachelor,0,20,3,3,2,4,34,No
+5529-DSNF,36,Male,Research & Development,Manager,3,78300,8,No,Travel_Frequently,Married,Bachelor,4,9,4,2,3,0,16,No
+2416-LCZQ,31,Female,Human Resources,Manager,3,72115,4,No,Travel_Rarely,Married,Bachelor,4,21,1,1,3,2,24,No
+8762-DOTQ,29,Female,Human Resources,Recruiter,1,28503,4,No,Travel_Frequently,Married,Master,2,1,2,3,3,0,35,No
+5251-CUZO,25,Male,Sales,Sales Representative,1,35571,4,No,Non-Travel,Single,Bachelor,0,5,3,3,2,4,17,No
+7399-FMRG,37,Male,Sales,Sales Executive,3,833540,10,No,Travel_Rarely,Single,Master,6,6,3,3,2,0,43,No
+3534-SUZR,37,Female,Sales,Sales Executive,4,89912,10,No,Travel_Rarely,Married,Master,0,1,1,3,2,2,8,No
+3358-MRTH,25,Male,Research & Development,Manager,5,211720,5,Yes,Travel_Frequently,Married,Bachelor,0,1,3,4,4,0,26,No
+8976-OHXD,40,Male,Operations,Manager,5,145979,13,No,Travel_Rarely,Single,High School,4,21,3,4,2,1,30,No
+5590-IBJL,33,Female,Human Resources,HR Executive,2,41131,6,No,Travel_Rarely,Married,Bachelor,2,15,2,4,1,4,14,No
+9746-TCXB,26,Male,Sales,Sales Executive,3,81636,5,No,Travel_Frequently,Married,Bachelor,2,3,4,1,3,3,29,No
+7934-XNJA,25,Female,Research & Development,Laboratory Technician,1,32153,3,Yes,Travel_Rarely,Single,Bachelor,0,4,1,2,1,0,10,No
+1618-ESCK,39,Female,Sales,Manager,5, ,10,No,Non-Travel,Married,Bachelor,1,12,2,2,4,3,31,No
+5913-JZMP,41,Female,Sales,Sales Executive,4,134822,14,No,Travel_Rarely,Single,PhD,0,16,2,4,4,1,38,No
+2176-UJDH,30,Female,Operations,Coordinator,2,45613,5,No,Travel_Frequently,Single,Bachelor,0,23,4,3,2,4,38,No
+4954-GYAZ,45,Male,Research & Development,Manager,5,221920,18,No,Travel_Rarely,Single,Bachelor,0,15,2,2,2,3,28,No
+7457-HIFZ,38,Female,Human Resources,Recruiter,1,37044,9,Yes,Non-Travel,Single,PhD,5,20,3,1,3,2,13,Yes
+2182-KEUJ,38,Male,Research & Development,Research Scientist,3,70967,13,No,Non-Travel,Divorced,Bachelor,4,6,1,3,2,5,22,Yes
+6844-XUMT,24,Female,Sales,Sales Executive,2,47611,4,Yes,Travel_Rarely,Married,PhD,4,22,1,2,3,0,15,No
+4412-ZIYJ,32,Male,Human Resources,Recruiter,2,40017,7,No,Travel_Rarely,Married,Bachelor,0,22,1,3,2,1,25,Yes
+5271-WZSO,35,Male,Sales,Sales Executive,3,79577,9,No,Travel_Rarely,Single,Bachelor,1,22,2,1,1,1,27,No
+8871-HCJG,34,Male,Sales,Sales Executive,2,42285,11,No,Travel_Rarely,Single,Bachelor,1,6,3,2,1,2,24,No
+9977-UAEN,32,Male,Operations,Operations Analyst,2,57770,12,Yes,Travel_Rarely,Married,Bachelor,4,1,4,3,2,1,22,No
+6348-EFJX,38,Male,Research & Development,Research Scientist,2,45634,7,No,Travel_Rarely,Married,PhD,4,8,3,1,1,2,24,No
+4802-SEFV,31,Male,Research & Development,Research Scientist,2,42661,6,Yes,Travel_Frequently,Married,Bachelor,0,17,1,2,2,1,27,No
+4517-FHXT,31,Male,Research & Development,Manager,4,116780,7,No,Travel_Rarely,Married,Master,0,7,2,2,1,3,33,No
+8435-UVPU,27,Male,Human Resources,Manager,4,126856,7,Yes,Travel_Rarely,Single,Bachelor,2,1,2,2,4,1,42,Yes
+7391-FLZH,31,Male,Operations,Operations Analyst,3,66109,9,No,Travel_Rarely,Married,Bachelor,4,12,3,2,2,3,23,No
+7680-EYUY,40,Male,Sales,Manager,5, ,11,No,Travel_Rarely,Married,Bachelor,0,1,3,2,2,4,3,No
+4679-KIGV,37,Female,Research & Development,Research Scientist,3,88438,13,Yes,Travel_Rarely,Single,Bachelor,5,5,3,2,2,2,27,Yes
+7449-ZQUG,45,Male,Sales,Sales Representative,1,35985,12,Yes,Travel_Frequently,Married,High School,3,3,3,3,3,0,28,Yes
+5507-SGDE,29,Female,Human Resources,Manager,4,116574,5,No,Travel_Rarely,Married,Bachelor,5,27,2,3,2,5,29,No
+5924-AGMS,32,Female,Research & Development,Manager,3,72181,10,No,Travel_Rarely,Single,Bachelor,0,1,2,2,3,0,35,Yes
+7383-DFLZ,27,Male,Operations,Coordinator,2,40746,4,No,Travel_Rarely,Married,PhD,4,7,3,4,4,0,19,No
+9937-ZWIC,37,Female,Operations,Manager,4,132285,7,Yes,Travel_Rarely,Married,Master,3,4,1,2,4,3,5,Yes
+1633-EQRN,37,Male,Operations,Manager,4,138009,3,Yes,Travel_Rarely,Married,Master,0,12,2,3,4,1,30,No
+7970-BWPS,36,Female,Human Resources,Recruiter,1,34728,7,No,Non-Travel,Single,High School,3,13,3,4,3,3,17,No
+5971-OVAF,36,Female,Human Resources,HR Executive,2,53904,9,No,Non-Travel,Divorced,High School,3,21,4,2,2,0,27,Yes
+2305-BUPJ,37,Female,Sales,Sales Representative,2,43339,10,No,Non-Travel,Married,Bachelor,4,13,3,2,3,2,26,No
+7660-RILK,30,Female,Research & Development,Research Scientist,3,68471,1,No,Travel_Rarely,Single,Bachelor,0,5,4,2,2,1,19,No
+4619-BALD,40,Male,Sales,Sales Executive,4,102991,8,No,Travel_Rarely,Divorced,Master,1,10,1,2,3,6,18,No
+7012-AIMA,42,Female,Sales,Sales Executive,2,44895,19,No,Travel_Rarely,Single,PhD,2,28,3,3,1,2,54,No
+7747-NRTB,29,Male,Sales,Manager,3,65110,4,No,Travel_Rarely,Divorced,Master,3,15,1,1,1,4,27,Yes
+6353-EQGL,41,Female,Human Resources,HR Executive,3,67915,9,No,Travel_Rarely,Married,Master,4,9,1,4,3,3,33,No
+3385-FYUQ,39,Male,Sales,Manager,3,82601,9,No,Travel_Rarely,Married,Master,5,32,1,1,4,4,27,Yes
+5713-WKHJ,35,Female,Research & Development,Research Scientist,2,45778,3,No,Travel_Rarely,Married,Master,1,10,3,3,4,0,24,No
+9154-RUWA,32,Male,Sales,Sales Representative,1,40669,5,No,Non-Travel,Divorced,Master,0,5,2,2,2,3,17,No
+7096-SSJW,45,Male,Operations,Operations Analyst,3,93696,15,No,Travel_Rarely,Married,Master,3,3,2,3,2,2,14,No
+5478-LOBC,36,Male,Research & Development,Laboratory Technician,2,52930,9,No,Travel_Rarely,Married,High School,2,3,3,3,4,2,24,No
+5936-OYPF,29,Male,Research & Development,Manager,3,69960,7,Yes,Travel_Rarely,Single,Bachelor,3,15,2,2,4,3,13,No
+8512-JSAM,34,Female,Research & Development,Research Scientist,3,98675,11,Yes,Travel_Frequently,Single,Bachelor,3,1,4,2,3,2,44,No
+9607-MHBI,38,Female,Research & Development,Manager,5,158798,12,Yes,Travel_Rarely,Divorced,Bachelor,3,13,3,4,2,0,35,No
+7653-MTGP,40,Female,Operations,Manager,4,103512,10,No,Travel_Rarely,Single,Bachelor,3,12,1,2,3,2,21,Yes
+4921-UHGL,36,Male,Sales,Sales Executive,3,84223,9,No,Travel_Rarely,Married,Bachelor,2,1,3,1,3,2,12,Yes
+8364-STZE,33,Male,Research & Development,Research Scientist,3,93608,7,No,Travel_Rarely,Divorced,Bachelor,4,8,3,4,2,3,31,No
+2937-TJYL,39,Female,Research & Development,Research Director,4,118292,7,No,Travel_Rarely,Married,Bachelor,2,14,3,2,1,2,19,No
+7664-VCZX,30,Male,Sales,Sales Representative,1,42622,7,Yes,Travel_Frequently,Married,Bachelor,3,16,3,3,3,0,28,Yes
+3261-MUQX,43,Female,Research & Development,Research Scientist,3,83649,12,Yes,Travel_Rarely,Divorced,Bachelor,3,5,3,3,3,4,35,Yes
+3346-INLT,29,Male,Sales,Sales Executive,3,80921,6,Yes,Travel_Rarely,Single,Master,2,10,4,4,4,5,26,Yes
+2544-DYIV,39,Male,Operations,Manager,4,150338,13,No,Non-Travel,Married,Master,4,12,2,4,4,4,0,No
+6144-YMTP,27,Female,Human Resources,Recruiter,2,57648,2,No,Travel_Rarely,Married,Bachelor,4,3,3,4,2,2,50,No
